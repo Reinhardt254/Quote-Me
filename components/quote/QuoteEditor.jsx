@@ -14,6 +14,8 @@ import {
   Trash2,
 } from "lucide-react";
 import QuoteCanvas from "@/components/quote/QuoteCanvas";
+import { TemplateThumb } from "@/components/quote/TemplatePicker";
+import QuoteRichEditor from "@/components/quote/QuoteRichEditor";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -21,7 +23,6 @@ import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import QuoteRichEditor from "@/components/quote/QuoteRichEditor";
 import {
   copyQuoteImageToClipboard,
   downloadQuoteImage,
@@ -111,6 +112,16 @@ export default function QuoteEditor({
   const queryPrompt = searchParams?.get("prompt") || "";
   const queryAuthor = searchParams?.get("author") || "";
   const queryTag = searchParams?.get("tag") || "";
+
+  const blobUrlRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (blobUrlRef.current) {
+        URL.revokeObjectURL(blobUrlRef.current);
+      }
+    };
+  }, []);
 
   useEffect(() => {
     const load = async () => {
@@ -522,40 +533,29 @@ export default function QuoteEditor({
                         key={i}
                         className="flex flex-col gap-2 rounded-xl border p-3"
                       >
+                        <Skeleton className="aspect-square w-full" />
                         <Skeleton className="h-4 w-1/2" />
-                        <Skeleton className="h-3 w-3/4" />
-                        <Skeleton className="h-3 w-2/3" />
                       </div>
                     ))
-                  : filteredTemplates.map((template) => {
-                      const active = post.templateId === template.id;
-                      return (
-                        <button
-                          key={template.id}
-                          type="button"
-                          onClick={() => handleTemplateSelect(template)}
-                          className={cn(
-                            "flex cursor-pointer flex-col gap-2 rounded-xl border p-3 text-left transition hover:border-primary",
-                            active
-                              ? "border-primary bg-primary/5 ring-2 ring-primary/20"
-                              : "border-border"
-                          )}
-                        >
-                          <div className="flex items-center justify-between gap-2">
-                            <span className="font-semibold">{template.name}</span>
-                            <Badge
-                              variant={active ? "default" : "secondary"}
-                              className="capitalize"
-                            >
-                              {active ? "Active" : template.category}
-                            </Badge>
-                          </div>
-                          <p className="text-xs text-muted-foreground">
-                            {template.description}
-                          </p>
-                        </button>
-                      );
-                    })}
+                  : filteredTemplates.map((template) => (
+                      <TemplateThumb
+                        key={template.id}
+                        layoutKey={template.layoutKey}
+                        image={
+                          post.image ||
+                          template.defaultImage?.url ||
+                          ""
+                        }
+                        name={template.name}
+                        category={
+                          post.templateId === template.id
+                            ? "Active"
+                            : template.category
+                        }
+                        active={post.templateId === template.id}
+                        onClick={() => handleTemplateSelect(template)}
+                      />
+                    ))}
               </CardContent>
             </Card>
           </TabsContent>
@@ -811,9 +811,13 @@ export default function QuoteEditor({
                       type="button"
                       variant="ghost"
                       size="sm"
-                      onClick={() =>
-                        setPost({ ...post, image: "", imageFile: null })
-                      }
+                      onClick={() => {
+                        if (blobUrlRef.current) {
+                          URL.revokeObjectURL(blobUrlRef.current);
+                          blobUrlRef.current = null;
+                        }
+                        setPost({ ...post, image: "", imageFile: null });
+                      }}
                     >
                       <ImageOff className="size-4" />
                       Remove photo
@@ -822,7 +826,7 @@ export default function QuoteEditor({
                 </div>
 
                 {!isPlayground ? (
-                  <div className="flex flex-col gap-1.5">
+                  <div className="flex flex-col gap-3">
                     <Label htmlFor="upload">Upload custom photo</Label>
                     <Input
                       id="upload"
@@ -830,13 +834,36 @@ export default function QuoteEditor({
                       accept="image/jpeg,image/png,image/webp,image/gif"
                       onChange={(e) => {
                         const file = e.target.files?.[0] || null;
-                        setPost({
-                          ...post,
+                        if (blobUrlRef.current) {
+                          URL.revokeObjectURL(blobUrlRef.current);
+                          blobUrlRef.current = null;
+                        }
+                        const preview = file ? URL.createObjectURL(file) : "";
+                        if (preview) blobUrlRef.current = preview;
+                        setPost((current) => ({
+                          ...current,
                           imageFile: file,
-                          image: file ? URL.createObjectURL(file) : post.image,
-                        });
+                          image: preview || current.image,
+                        }));
                       }}
                     />
+                    {post.imageFile ||
+                    (post.image && post.image.startsWith("blob:")) ? (
+                      <div className="overflow-hidden rounded-xl border bg-muted">
+                        <div className="flex items-center justify-between gap-2 border-b px-3 py-2">
+                          <p className="truncate text-sm font-medium">
+                            {post.imageFile?.name || "Uploaded preview"}
+                          </p>
+                          <Badge variant="secondary">Preview</Badge>
+                        </div>
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={post.image}
+                          alt="Uploaded background preview"
+                          className="max-h-56 w-full object-cover"
+                        />
+                      </div>
+                    ) : null}
                   </div>
                 ) : null}
 
@@ -869,9 +896,17 @@ export default function QuoteEditor({
                   <button
                     key={image.id}
                     type="button"
-                    onClick={() =>
-                      setPost({ ...post, image: image.url, imageFile: null })
-                    }
+                    onClick={() => {
+                      if (blobUrlRef.current) {
+                        URL.revokeObjectURL(blobUrlRef.current);
+                        blobUrlRef.current = null;
+                      }
+                      setPost({
+                        ...post,
+                        image: image.url,
+                        imageFile: null,
+                      });
+                    }}
                     className={cn(
                       "group relative aspect-square cursor-pointer overflow-hidden rounded-lg border",
                       post.image === image.url

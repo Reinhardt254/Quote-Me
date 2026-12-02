@@ -56,14 +56,22 @@ const SiteHeader = () => {
             <>
               <Link
                 href="/dashboard"
-                className="transition-colors hover:text-foreground"
+                className={cn(
+                  "transition-colors hover:text-foreground",
+                  pathname.startsWith("/dashboard") &&
+                    "font-semibold text-foreground"
+                )}
               >
                 Dashboard
               </Link>
               {admin ? (
                 <Link
                   href="/admin"
-                  className="transition-colors hover:text-foreground"
+                  className={cn(
+                    "transition-colors hover:text-foreground",
+                    pathname.startsWith("/admin") &&
+                      "font-semibold text-foreground"
+                  )}
                 >
                   Admin
                 </Link>
@@ -75,6 +83,11 @@ const SiteHeader = () => {
         <div className="hidden items-center gap-2.5 md:flex">
           {session?.user ? (
             <>
+              {admin ? (
+                <Button asChild variant="outline">
+                  <Link href="/admin">Admin</Link>
+                </Button>
+              ) : null}
               <Button asChild>
                 <Link href="/dashboard/quotes/new">
                   <Sparkles className="size-4" />
@@ -139,9 +152,11 @@ const SiteHeader = () => {
                   Dashboard
                 </Link>
                 {admin ? (
-                  <Link href="/admin" onClick={() => setOpen(false)}>
-                    Admin
-                  </Link>
+                  <Button asChild variant="outline">
+                    <Link href="/admin" onClick={() => setOpen(false)}>
+                      Admin
+                    </Link>
+                  </Button>
                 ) : null}
                 <Button asChild>
                   <Link

@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/sidebar";
 import { Separator } from "@/components/ui/separator";
 import { signOut, useSession } from "@lib/auth-client";
+import { isAdminClient } from "@/lib/admin-client";
 
 export default function DashboardShell({
   children,
@@ -18,6 +19,7 @@ export default function DashboardShell({
   variant = "user",
 }) {
   const { data: session } = useSession();
+  const admin = isAdminClient(session?.user);
 
   return (
     <SidebarProvider>
@@ -37,6 +39,11 @@ export default function DashboardShell({
                   height={28}
                   className="rounded-full"
                 />
+              ) : null}
+              {admin && variant === "user" ? (
+                <Button asChild variant="outline" size="sm">
+                  <Link href="/admin">Admin</Link>
+                </Button>
               ) : null}
               <Button asChild variant="outline" size="sm">
                 <Link href="/dashboard/quotes/new">New quote</Link>

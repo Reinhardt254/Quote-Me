@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Search, Star } from "lucide-react";
 import ListPagination from "@/components/ListPagination";
 import { TableRowSkeleton } from "@/components/quote/QuoteCardSkeleton";
+import TemplatePicker from "@/components/quote/TemplatePicker";
 import {
   Table,
   TableBody,
@@ -15,13 +16,6 @@ import {
 } from "@/components/ui/table";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
 import { stripHtml } from "@/lib/sanitize-html";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
@@ -189,28 +183,21 @@ export default function AdminQuotesPage() {
                       </Button>
                     </TableCell>
                     <TableCell>
-                      <Select
+                      <TemplatePicker
+                        label=""
+                        compact
+                        templates={templates}
                         value={quote.templateId || "none"}
-                        onValueChange={(value) =>
+                        allowNone
+                        noneLabel="No template"
+                        onChange={(template) =>
                           patchQuote(
                             quote._id,
-                            { templateId: value === "none" ? null : value },
+                            { templateId: template?.id || null },
                             "Template updated"
                           )
                         }
-                      >
-                        <SelectTrigger className="w-[160px]">
-                          <SelectValue placeholder="Template" />
-                        </SelectTrigger>
-                        <SelectContent>
-                          <SelectItem value="none">None</SelectItem>
-                          {templates.map((template) => (
-                            <SelectItem key={template.id} value={template.id}>
-                              {template.name}
-                            </SelectItem>
-                          ))}
-                        </SelectContent>
-                      </Select>
+                      />
                     </TableCell>
                     <TableCell className="space-x-1.5 whitespace-nowrap text-right">
                       <Button

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Plus, Trash2 } from "lucide-react";
 import QuoteCanvas from "@/components/quote/QuoteCanvas";
 import { QuoteCardSkeletonGrid } from "@/components/quote/QuoteCardSkeleton";
+import TemplatePicker from "@/components/quote/TemplatePicker";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -27,6 +28,13 @@ import { LAYOUT_KEYS, TEMPLATE_CATEGORIES } from "@/lib/quote-presets";
 import { toast } from "sonner";
 
 const CATEGORIES = TEMPLATE_CATEGORIES.filter((c) => c.key !== "all");
+
+const LAYOUT_OPTIONS = LAYOUT_KEYS.map((key) => ({
+  id: key,
+  name: key.charAt(0).toUpperCase() + key.slice(1),
+  layoutKey: key,
+  category: "layout",
+}));
 
 export default function AdminTemplatesPage() {
   const [templates, setTemplates] = useState([]);
@@ -167,47 +175,36 @@ export default function AdminTemplatesPage() {
                   placeholder="Short description for creators"
                 />
               </div>
-              <div className="grid grid-cols-2 gap-3">
-                <div className="flex flex-col gap-1.5">
-                  <Label>Layout</Label>
-                  <Select
-                    value={draft.layoutKey}
-                    onValueChange={(layoutKey) =>
-                      setDraft({ ...draft, layoutKey })
-                    }
-                  >
-                    <SelectTrigger className="w-full">
-                      <SelectValue />
-                    </SelectTrigger>
-                    <SelectContent>
-                      {LAYOUT_KEYS.map((layout) => (
-                        <SelectItem key={layout} value={layout}>
-                          {layout}
-                        </SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
-                </div>
-                <div className="flex flex-col gap-1.5">
-                  <Label>Category</Label>
-                  <Select
-                    value={draft.category}
-                    onValueChange={(category) =>
-                      setDraft({ ...draft, category })
-                    }
-                  >
-                    <SelectTrigger className="w-full">
-                      <SelectValue />
-                    </SelectTrigger>
-                    <SelectContent>
-                      {CATEGORIES.map((c) => (
-                        <SelectItem key={c.key} value={c.key}>
-                          {c.label}
-                        </SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
-                </div>
+              <TemplatePicker
+                label="Layout design"
+                templates={LAYOUT_OPTIONS}
+                value={draft.layoutKey}
+                onChange={(tpl) =>
+                  setDraft({
+                    ...draft,
+                    layoutKey: tpl?.layoutKey || "brutalist",
+                  })
+                }
+              />
+              <div className="flex flex-col gap-1.5">
+                <Label>Category</Label>
+                <Select
+                  value={draft.category}
+                  onValueChange={(category) =>
+                    setDraft({ ...draft, category })
+                  }
+                >
+                  <SelectTrigger className="w-full">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {CATEGORIES.map((c) => (
+                      <SelectItem key={c.key} value={c.key}>
+                        {c.label}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
               </div>
               <div className="flex flex-col gap-1.5">
                 <Label>Default image</Label>
@@ -294,47 +291,35 @@ export default function AdminTemplatesPage() {
                     }}
                   />
                 </div>
-                <div className="grid grid-cols-2 gap-2">
-                  <div className="flex flex-col gap-1">
-                    <Label>Layout</Label>
-                    <Select
-                      value={template.layoutKey}
-                      onValueChange={(layoutKey) =>
-                        saveTemplate(template, { layoutKey })
-                      }
-                    >
-                      <SelectTrigger className="w-full">
-                        <SelectValue />
-                      </SelectTrigger>
-                      <SelectContent>
-                        {LAYOUT_KEYS.map((layout) => (
-                          <SelectItem key={layout} value={layout}>
-                            {layout}
-                          </SelectItem>
-                        ))}
-                      </SelectContent>
-                    </Select>
-                  </div>
-                  <div className="flex flex-col gap-1">
-                    <Label>Category</Label>
-                    <Select
-                      value={template.category || "minimal"}
-                      onValueChange={(category) =>
-                        saveTemplate(template, { category })
-                      }
-                    >
-                      <SelectTrigger className="w-full">
-                        <SelectValue />
-                      </SelectTrigger>
-                      <SelectContent>
-                        {CATEGORIES.map((c) => (
-                          <SelectItem key={c.key} value={c.key}>
-                            {c.label}
-                          </SelectItem>
-                        ))}
-                      </SelectContent>
-                    </Select>
-                  </div>
+                <TemplatePicker
+                  label="Layout design"
+                  templates={LAYOUT_OPTIONS}
+                  value={template.layoutKey}
+                  onChange={(tpl) =>
+                    saveTemplate(template, {
+                      layoutKey: tpl?.layoutKey || template.layoutKey,
+                    })
+                  }
+                />
+                <div className="flex flex-col gap-1">
+                  <Label>Category</Label>
+                  <Select
+                    value={template.category || "minimal"}
+                    onValueChange={(category) =>
+                      saveTemplate(template, { category })
+                    }
+                  >
+                    <SelectTrigger className="w-full">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {CATEGORIES.map((c) => (
+                        <SelectItem key={c.key} value={c.key}>
+                          {c.label}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
                 </div>
                 <div className="flex flex-col gap-1">
                   <Label>Default image</Label>

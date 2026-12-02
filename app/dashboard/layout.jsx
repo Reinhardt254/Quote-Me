@@ -9,6 +9,7 @@ const titles = {
   "/dashboard": "Overview",
   "/dashboard/quotes": "My quotes",
   "/dashboard/quotes/new": "Quote studio",
+  "/dashboard/bible": "Bible verses",
   "/dashboard/collections": "Collections",
   "/dashboard/favorites": "Favorites",
   "/dashboard/brand": "Brand kit",

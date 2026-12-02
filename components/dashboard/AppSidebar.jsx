@@ -37,6 +37,7 @@ const userLinks = [
   { href: "/dashboard", label: "Overview", icon: LayoutDashboard },
   { href: "/dashboard/quotes/new", label: "New quote", icon: PenSquare },
   { href: "/dashboard/quotes", label: "My quotes", icon: Quote },
+  { href: "/dashboard/bible", label: "Bible verses", icon: BookMarked },
   { href: "/dashboard/collections", label: "Collections", icon: FolderKanban },
   { href: "/dashboard/favorites", label: "Favorites", icon: Bookmark },
   { href: "/dashboard/brand", label: "Brand kit", icon: Palette },
@@ -72,11 +73,18 @@ export function AppSidebar({ variant = "user" }) {
       <SidebarHeader>
         <SidebarMenu>
           <SidebarMenuItem>
-            <SidebarMenuButton size="lg" render={<Link href="/" />}>
-              <span className="flex size-7 items-center justify-center rounded-md bg-primary text-xs font-bold text-primary-foreground">
+            <SidebarMenuButton
+              size="lg"
+              render={<Link href="/" />}
+              tooltip="Quote-Me"
+              className="group-data-[collapsible=icon]:justify-center"
+            >
+              <span className="flex size-7 shrink-0 items-center justify-center rounded-md bg-primary text-xs font-bold text-primary-foreground">
                 Q
               </span>
-              <span className="font-semibold">Quote-Me</span>
+              <span className="truncate font-semibold group-data-[collapsible=icon]:hidden">
+                Quote-Me
+              </span>
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>

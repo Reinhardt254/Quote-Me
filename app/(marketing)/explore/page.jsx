@@ -6,6 +6,7 @@ import { Flame, Search, Sparkles } from "lucide-react";
 import PromptCard from "@/components/PromptCard";
 import ListPagination from "@/components/ListPagination";
 import { QuoteCardSkeletonGrid } from "@/components/quote/QuoteCardSkeleton";
+import TemplatePicker from "@/components/quote/TemplatePicker";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -126,7 +127,7 @@ export default function ExplorePage() {
         </Button>
       </div>
 
-      <div className="mb-6 grid gap-3 rounded-xl border bg-card p-4 md:grid-cols-[1fr_200px_180px]">
+      <div className="mb-6 grid gap-3 rounded-xl border bg-card p-4 md:grid-cols-[1fr_260px_180px] md:items-end">
         <div className="relative">
           <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
           <Input
@@ -137,22 +138,18 @@ export default function ExplorePage() {
           />
         </div>
 
-        <Select
+        <TemplatePicker
+          label=""
+          templates={templates}
           value={selectedTemplateId}
-          onValueChange={(val) => setSelectedTemplateId(val || "all")}
-        >
-          <SelectTrigger className="w-full">
-            <SelectValue placeholder="All templates" />
-          </SelectTrigger>
-          <SelectContent>
-            <SelectItem value="all">All templates</SelectItem>
-            {templates.map((tpl) => (
-              <SelectItem key={tpl.id} value={tpl.id}>
-                {tpl.name}
-              </SelectItem>
-            ))}
-          </SelectContent>
-        </Select>
+          allowNone
+          noneValue="all"
+          noneLabel="All templates"
+          buttonLabel="All templates"
+          onChange={(template) =>
+            setSelectedTemplateId(template?.id || "all")
+          }
+        />
 
         <Select value={sort} onValueChange={(val) => setSort(val || "newest")}>
           <SelectTrigger className="w-full">

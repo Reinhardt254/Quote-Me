@@ -33,7 +33,7 @@ export const POST = async (req) => {
       id: randomUUID(),
       name: body.name,
       slug,
-      layoutKey: body.layoutKey || "classic",
+      layoutKey: body.layoutKey || "brutalist",
       category: body.category || "minimal",
       description: body.description || "",
       active: body.active !== false,

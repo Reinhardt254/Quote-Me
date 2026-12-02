@@ -1,0 +1,5600 @@
+{
+  "categories": [
+    "anger",
+    "courage",
+    "failure",
+    "health",
+    "jealousy",
+    "love",
+    "patience",
+    "relationship",
+    "respect",
+    "sad",
+    "smile",
+    "strength",
+    "success",
+    "faith",
+    "inspirational",
+    "thankful",
+    "truth",
+    "wisdom",
+    "motivational",
+    "life",
+    "morning",
+    "uplifting",
+    "stressed",
+    "anxious",
+    "calm",
+    "gratitude"
+  ],
+  "items": [
+    {
+      "id": "cq-00001",
+      "text": "Anger is one letter short of danger.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00002",
+      "text": "The best way to deal with anger is to not let it control you.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00003",
+      "text": "Anger is a wind which blows out the lamp of the mind.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00004",
+      "text": "He who angers you conquers you.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00005",
+      "text": "Don’t let anger consume you.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00006",
+      "text": "Anger is a temporary madness.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00007",
+      "text": "Speak when you are angry and you’ll make the best speech you’ll ever regret.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00008",
+      "text": "Anger makes you smaller, while forgiveness forces you to grow beyond what you were.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00009",
+      "text": "When anger rises, think of the consequences.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00010",
+      "text": "Anger is never without a reason, but seldom with a good one.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00011",
+      "text": "A moment of patience in a moment of anger saves you a hundred moments of regret.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00012",
+      "text": "Anger is like a stone thrown into a hornet’s nest.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00013",
+      "text": "Anger is a feeling that makes your mouth work faster than your mind.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00014",
+      "text": "The greatest remedy for anger is delay.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00015",
+      "text": "Anger is a form of fear.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00016",
+      "text": "You will not be punished for your anger, you will be punished by your anger.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00017",
+      "text": "Anger is a destructive force, it clouds your judgment.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00018",
+      "text": "Let go of anger before it burns you.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00019",
+      "text": "Anger is an acid that can do more harm to the vessel in which it is stored than to anything on which it is poured.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00020",
+      "text": "Holding onto anger is like drinking poison and expecting the other person to die.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00021",
+      "text": "Anger does not solve anything.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00022",
+      "text": "When you’re angry, don’t act. Just breathe.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00023",
+      "text": "You will never get rid of your anger by pretending it’s not there.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00024",
+      "text": "The more anger towards the past you carry in your heart, the less capable you are of loving in the present.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00025",
+      "text": "An angry person opens his mouth and closes his mind.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00026",
+      "text": "Anger is a short madness.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00027",
+      "text": "Silence is often the best response to anger.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00028",
+      "text": "Anger is a wind which blows out the lamp of the mind.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00029",
+      "text": "Let your anger flow but don't let it control you.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00030",
+      "text": "Anger is like a fire. If you don’t control it, it will burn you.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00031",
+      "text": "Don’t let your anger control your life.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00032",
+      "text": "A fool gives full vent to his anger, but a wise man keeps himself under control.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00033",
+      "text": "Anger is a weapon, use it wisely.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00034",
+      "text": "Anger is the one thing that can destroy a relationship.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00035",
+      "text": "Keep calm and let go of your anger.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00036",
+      "text": "Anger is a waste of energy.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00037",
+      "text": "Anger is a double-edged sword.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00038",
+      "text": "Anger burns, but it doesn't light the way.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00039",
+      "text": "Anger is one of the most powerful emotions, use it with caution.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00040",
+      "text": "You can’t stop the waves, but you can learn to surf your anger.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00041",
+      "text": "Anger is like a storm, it passes.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00042",
+      "text": "Never let your anger make you feel small.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00043",
+      "text": "Anger can cloud your judgment and ruin your peace of mind.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00044",
+      "text": "Anger is a feeling you need to control before it controls you.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00045",
+      "text": "In moments of anger, take a deep breath and think.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00046",
+      "text": "Anger is a fire that burns the one who carries it.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00047",
+      "text": "Sometimes the best response to anger is to remain calm.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00048",
+      "text": "Anger never solves anything, it only makes things worse.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00049",
+      "text": "Anger clouds judgment and leads to regrets.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00050",
+      "text": "Anger is a thief that steals your peace of mind.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00051",
+      "text": "Anger is a reaction, not a solution.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00052",
+      "text": "Anger keeps you in a constant state of unrest.",
+      "author": null,
+      "category": "anger"
+    },
+    {
+      "id": "cq-00053",
+      "text": "Courage is not the absence of fear, but the triumph over it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00054",
+      "text": "Fear is a reaction. Courage is a decision.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00055",
+      "text": "Courage is grace under pressure.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00056",
+      "text": "The only courage that matters is the kind that gets you from one moment to the next.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00057",
+      "text": "Courage is not the absence of fear, but the willingness to face it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00058",
+      "text": "It takes courage to grow up and become who you really are.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00059",
+      "text": "Courage is being scared to death, but saddling up anyway.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00060",
+      "text": "With courage, you can overcome any obstacle.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00061",
+      "text": "Courage is the power to let go of the familiar.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00062",
+      "text": "Courage is not the absence of fear but the mastery of it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00063",
+      "text": "True courage is in facing danger when you are afraid.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00064",
+      "text": "Courage starts with showing up and letting yourself be seen.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00065",
+      "text": "Courage is the willingness to act in spite of fear.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00066",
+      "text": "It takes courage to stand up and speak. It takes even more courage to sit down and listen.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00067",
+      "text": "Courage is the ability to stand up and say what needs to be said.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00068",
+      "text": "The most courageous act is still to think for yourself. Aloud.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00069",
+      "text": "Courage is resistance to fear, mastery of fear, not absence of fear.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00070",
+      "text": "To live without hope is to cease to live. Courage is what keeps us going.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00071",
+      "text": "Courage is knowing what not to fear.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00072",
+      "text": "A person who has no courage will never grow.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00073",
+      "text": "Courage is the art of being the only one who knows you’re scared to death.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00074",
+      "text": "You can’t have courage without fear.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00075",
+      "text": "Courage doesn’t always roar, sometimes it’s the quiet voice at the end of the day saying, ‘I will try again tomorrow.’",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00076",
+      "text": "Courage is not having the strength to go on; it is going on when you don’t have strength.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00077",
+      "text": "Courage is the bridge between fear and victory.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00078",
+      "text": "Courage is not the absence of fear but the determination to press on in spite of it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00079",
+      "text": "It takes courage to say yes to rest and play in a culture where exhaustion is seen as a status symbol.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00080",
+      "text": "Courage is the willingness to be yourself.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00081",
+      "text": "Courage is the first of human qualities because it is the quality which guarantees the others.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00082",
+      "text": "Courage is being brave enough to speak your truth.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00083",
+      "text": "Courage is the ability to step forward even when you don’t know what will happen.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00084",
+      "text": "Without courage, you cannot practice any other virtue consistently.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00085",
+      "text": "Courage is about being brave enough to fail.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00086",
+      "text": "True courage is not the absence of fear but the willingness to move forward regardless of it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00087",
+      "text": "Courage is not the absence of fear, but the ability to face it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00088",
+      "text": "Courage is the ability to take action even when the outcome is uncertain.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00089",
+      "text": "Courage is a love affair with the unknown.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00090",
+      "text": "Every great dream begins with a dreamer who has the courage to chase it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00091",
+      "text": "Courage is the power of the mind to overcome fear.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00092",
+      "text": "Courage is knowing you are scared to death and doing it anyway.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00093",
+      "text": "Courage is not the absence of fear, but the strength to move forward in spite of it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00094",
+      "text": "Courage isn’t having the strength to go on, it’s going on when you don’t have strength.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00095",
+      "text": "Courage is the willingness to face discomfort and find your strength in it.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00096",
+      "text": "Courage is the power to do what you are afraid to do.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00097",
+      "text": "Courage is being scared to death but saddling up anyway.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00098",
+      "text": "Courage is being able to walk away from something that no longer serves you.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00099",
+      "text": "The brave may not live forever, but the cautious do not live at all.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00100",
+      "text": "Courage is about being strong enough to trust yourself.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00101",
+      "text": "Sometimes, courage is not about doing the big thing; it's about doing the small things every day.",
+      "author": null,
+      "category": "courage"
+    },
+    {
+      "id": "cq-00102",
+      "text": "Failure is simply the opportunity to begin again, this time more intelligently.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00103",
+      "text": "Failure is not the opposite of success; it’s part of success.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00104",
+      "text": "It’s fine to celebrate success, but it is more important to heed the lessons of failure.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00105",
+      "text": "Failure is the key to success; each mistake teaches us something.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00106",
+      "text": "Don’t fear failure. Fear being in the exact same place next year as you are today.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00107",
+      "text": "Failure is not falling down, but staying down.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00108",
+      "text": "Success is not built on success. It’s built on failure, frustration, and sometimes even catastrophe.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00109",
+      "text": "Failure is only the opportunity to begin again, only this time more wisely.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00110",
+      "text": "The only real failure in life is not to be true to what you know is right.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00111",
+      "text": "Failure is the condiment that gives success its flavor.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00112",
+      "text": "Failure is not a permanent condition, it’s a temporary one.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00113",
+      "text": "Failure is a detour, not a dead-end street.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00114",
+      "text": "Remember, there’s no such thing as a small act of failure.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00115",
+      "text": "You learn more from failure than from success. Don’t let it stop you. Failure builds character.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00116",
+      "text": "Failure should be our teacher, not our undertaker.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00117",
+      "text": "Failure is just another step toward success.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00118",
+      "text": "Failure is not fatal, but failure to change might be.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00119",
+      "text": "Don’t be afraid to fail. Be afraid of not trying.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00120",
+      "text": "Failure doesn’t define you, it refines you.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00121",
+      "text": "In the middle of difficulty lies opportunity.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00122",
+      "text": "Failure is a bruise, not a tattoo.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00123",
+      "text": "Failure is a part of success. Embrace it.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00124",
+      "text": "Every failure is a lesson, and every lesson brings us closer to success.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00125",
+      "text": "It’s not how many times you fall, but how many times you get back up.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00126",
+      "text": "Failure is success in progress.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00127",
+      "text": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00128",
+      "text": "Failure is only a temporary change in direction to set you straight for your next success.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00129",
+      "text": "Fail often so you can succeed sooner.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00130",
+      "text": "There is no failure except in no longer trying.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00131",
+      "text": "Failure is just another word for learning.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00132",
+      "text": "Failure is the stepping stone to greatness.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00133",
+      "text": "Don’t let failure stop you from doing your best.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00134",
+      "text": "Failure is not a defeat; it’s a lesson.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00135",
+      "text": "The only real failure is the failure to try.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00136",
+      "text": "Failure is the foundation of success.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00137",
+      "text": "Failure isn’t fatal, but failure to change might be.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00138",
+      "text": "Failure is the opportunity to begin again, this time more intelligently.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00139",
+      "text": "Failure is the practice ground for success.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00140",
+      "text": "There are no failures, only experiences.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00141",
+      "text": "Failure is the mother of success.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00142",
+      "text": "The only failure is not trying.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00143",
+      "text": "Failure is a moment, not a lifetime.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00144",
+      "text": "You only fail when you stop trying.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00145",
+      "text": "Failure is proof that you are trying.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00146",
+      "text": "Failure is a temporary condition, success is a lasting one.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00147",
+      "text": "Failure is part of the journey, not the destination.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00148",
+      "text": "Fail better next time.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00149",
+      "text": "Failure is the greatest teacher.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00150",
+      "text": "Failure makes success sweeter.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00151",
+      "text": "Failure is a lesson disguised as disappointment.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00152",
+      "text": "Every failure is an opportunity for improvement.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00153",
+      "text": "A failure is not a loss; it’s an opportunity for a fresh start.",
+      "author": null,
+      "category": "failure"
+    },
+    {
+      "id": "cq-00154",
+      "text": "Health is wealth.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00155",
+      "text": "Take care of your body; it’s the only place you have to live.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00156",
+      "text": "A healthy outside starts from the inside.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00157",
+      "text": "Happiness is the highest form of health.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00158",
+      "text": "Your health is an investment, not an expense.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00159",
+      "text": "The greatest wealth is health.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00160",
+      "text": "Healthy mind, healthy body.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00161",
+      "text": "A good laugh and a long sleep are the best cures in the doctor’s book.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00162",
+      "text": "Take care of your body, or you’ll have to take care of your illness.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00163",
+      "text": "He who has health has hope, and he who has hope has everything.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00164",
+      "text": "Health is not valued until sickness comes.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00165",
+      "text": "An ounce of prevention is worth a pound of cure.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00166",
+      "text": "The first wealth is health.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00167",
+      "text": "Your body deserves the best.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00168",
+      "text": "Eating right is a form of self-respect.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00169",
+      "text": "Healthy habits are the key to long-term success.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00170",
+      "text": "If you don’t take care of your body, where will you live?",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00171",
+      "text": "Invest in your health today for a better tomorrow.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00172",
+      "text": "The body achieves what the mind believes.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00173",
+      "text": "It’s not about being the best, it’s about being healthy.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00174",
+      "text": "Health is a state of complete harmony of the body, mind, and spirit.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00175",
+      "text": "Good health is not something we can buy, but it’s something we can work for.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00176",
+      "text": "Take care of your body; it’s the only one you have.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00177",
+      "text": "Exercise is a celebration of what your body can do, not a punishment for what you ate.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00178",
+      "text": "A healthy outside starts from the inside.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00179",
+      "text": "Health is the crown on the well person’s head that only the ill person can see.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00180",
+      "text": "To enjoy the glow of good health, you must exercise.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00181",
+      "text": "The groundwork for all happiness is good health.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00182",
+      "text": "Time and health are two precious assets that we don’t recognize and appreciate until they have been depleted.",
+      "author": null,
+      "category": "health"
+    },
+    {
+      "id": "cq-00183",
+      "text": "Jealousy is the art of counting someone else’s blessings instead of your own.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00184",
+      "text": "Jealousy is a terrible disease; get well soon.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00185",
+      "text": "The only thing more exhausting than being jealous is pretending you’re not.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00186",
+      "text": "Jealousy is the fear of comparison.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00187",
+      "text": "Jealousy is a green-eyed monster.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00188",
+      "text": "Jealousy is an ugly emotion that only hurts the person who feels it.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00189",
+      "text": "Comparison is the thief of joy.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00190",
+      "text": "Don’t let jealousy eat you up from the inside out.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00191",
+      "text": "Jealousy is the cousin of insecurity.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00192",
+      "text": "Jealousy is the insecurity of the soul.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00193",
+      "text": "A jealous person is a person with low self-esteem.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00194",
+      "text": "Jealousy is the lack of self-love.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00195",
+      "text": "Jealousy can turn the sweetest friendship sour.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00196",
+      "text": "Jealousy is a poison that destroys trust and happiness.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00197",
+      "text": "The jealous are troublesome to others, but a torment to themselves.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00198",
+      "text": "Jealousy is a mental cancer.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00199",
+      "text": "A jealous person is never at peace.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00200",
+      "text": "Jealousy is just love and hate at the same time.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00201",
+      "text": "Jealousy is an insult to your own self-worth.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00202",
+      "text": "Nothing in life is more beautiful than self-contentment.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00203",
+      "text": "Jealousy is the fear of comparison.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00204",
+      "text": "When you stop comparing yourself to others, jealousy disappears.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00205",
+      "text": "Jealousy will drive you to the wrong decisions.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00206",
+      "text": "Don’t let jealousy destroy what you have.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00207",
+      "text": "Jealousy is the worst enemy of love.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00208",
+      "text": "Jealousy isn’t love; it’s insecurity.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00209",
+      "text": "Being jealous of others is a sign of self-doubt.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00210",
+      "text": "Jealousy will rob you of your happiness.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00211",
+      "text": "Jealousy is a waste of energy.",
+      "author": null,
+      "category": "jealousy"
+    },
+    {
+      "id": "cq-00212",
+      "text": "Love is not about possession, it’s about appreciation.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00213",
+      "text": "Love is the only reality, and it’s not a mere sentiment.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00214",
+      "text": "Love is the greatest gift that one can give or receive.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00215",
+      "text": "Where there is love, there is life.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00216",
+      "text": "To love and be loved is to feel the sun from both sides.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00217",
+      "text": "True love is not about finding someone, it’s about creating a relationship.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00218",
+      "text": "Love is composed of a single soul inhabiting two bodies.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00219",
+      "text": "Love is the bridge between you and everything.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00220",
+      "text": "Love is the closest thing we have to magic.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00221",
+      "text": "Love is an endless act of forgiveness.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00222",
+      "text": "To love is to recognize yourself in another.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00223",
+      "text": "Love is not something you feel, it’s something you do.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00224",
+      "text": "Love doesn’t make the world go round; love is what makes the ride worthwhile.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00225",
+      "text": "Love is the master key that opens the gates of happiness.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00226",
+      "text": "Love is the greatest refreshment in life.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00227",
+      "text": "Love is not about how many days, months, or years you have been together. Love is about how much you love each other every day.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00228",
+      "text": "Love begins in the moment you choose to be vulnerable.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00229",
+      "text": "Love is like the wind, you can’t see it, but you can feel it.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00230",
+      "text": "Love is a language spoken by everyone, but understood only by the heart.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00231",
+      "text": "In love, there are no boundaries, only possibilities.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00232",
+      "text": "True love is not about perfection, it’s about accepting each other’s flaws.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00233",
+      "text": "Love is when the other person’s happiness is more important than your own.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00234",
+      "text": "Love is the light that brightens our darkest days.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00235",
+      "text": "Love is not about finding someone to live with; it’s about finding someone you can’t imagine living without.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00236",
+      "text": "Love is what makes the impossible seem possible.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00237",
+      "text": "Love is a gift that should be cherished and protected.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00238",
+      "text": "Love doesn’t have to be perfect, it just has to be true.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00239",
+      "text": "True love is about growing together.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00240",
+      "text": "Love is a choice you make every day.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00241",
+      "text": "Love is a state of being that elevates us to greatness.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00242",
+      "text": "Love is the answer, no matter the question.",
+      "author": null,
+      "category": "love"
+    },
+    {
+      "id": "cq-00243",
+      "text": "Patience is not the ability to wait, but how you act while you're waiting.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00244",
+      "text": "Good things come to those who wait.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00245",
+      "text": "Patience is a key element of success.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00246",
+      "text": "The greatest power is patience.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00247",
+      "text": "Patience is bitter, but its fruit is sweet.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00248",
+      "text": "All things come to those who wait.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00249",
+      "text": "Patience is the companion of wisdom.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00250",
+      "text": "Have patience. All things are difficult before they become easy.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00251",
+      "text": "Patience is not passive, on the contrary, it is concentrated strength.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00252",
+      "text": "With patience, we can achieve anything.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00253",
+      "text": "Patience is the art of concealing your impatience.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00254",
+      "text": "Patience is a virtue, and it’s one worth mastering.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00255",
+      "text": "Patience is the secret to success.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00256",
+      "text": "Time and patience can heal almost any wound.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00257",
+      "text": "In the middle of difficulty lies patience.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00258",
+      "text": "Patience is the ability to endure difficult circumstances.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00259",
+      "text": "Patience teaches us to wait for the right moment.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00260",
+      "text": "Patience is a form of strength.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00261",
+      "text": "Patience is the key to contentment.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00262",
+      "text": "Patience is the ability to let your light shine after the storm has passed.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00263",
+      "text": "Patience is the best remedy for every trouble.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00264",
+      "text": "Patience is the foundation of all virtues.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00265",
+      "text": "Patience makes everything possible.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00266",
+      "text": "Patience is a form of self-control.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00267",
+      "text": "Patience is the mark of true wisdom.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00268",
+      "text": "With patience, you can turn frustration into peace.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00269",
+      "text": "Patience allows us to see the bigger picture.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00270",
+      "text": "Patience unlocks the door to great things.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00271",
+      "text": "A moment of patience may ward off a great disaster.",
+      "author": null,
+      "category": "patience"
+    },
+    {
+      "id": "cq-00272",
+      "text": "A great relationship is about two things: First, appreciating the similarities, and second, respecting the differences.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00273",
+      "text": "A successful relationship requires falling in love multiple times, but always with the same person.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00274",
+      "text": "Relationships thrive on love, respect, and communication.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00275",
+      "text": "A true relationship is two imperfect people refusing to give up on each other.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00276",
+      "text": "The best relationships are the ones where you can be your true self.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00277",
+      "text": "A relationship is about compromise, understanding, and support.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00278",
+      "text": "A healthy relationship is built on trust and mutual respect.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00279",
+      "text": "Love is the foundation of every strong relationship.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00280",
+      "text": "True love is built on understanding, patience, and compromise.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00281",
+      "text": "Good relationships require effort, understanding, and a lot of patience.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00282",
+      "text": "In relationships, you don’t find someone you can live with, you find someone you can’t live without.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00283",
+      "text": "Strong relationships are built on honesty, trust, and respect.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00284",
+      "text": "A relationship is not about perfect moments but about making moments perfect together.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00285",
+      "text": "Relationships aren’t perfect, but they are worth it.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00286",
+      "text": "The best relationship is the one in which your love for each other is greater than your differences.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00287",
+      "text": "A strong relationship requires two people to be independent yet together.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00288",
+      "text": "Relationships are not about finding the perfect person, but about seeing an imperfect person perfectly.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00289",
+      "text": "The most important thing in a relationship is respect, followed by trust.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00290",
+      "text": "True love isn’t about perfection; it’s about learning and growing together.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00291",
+      "text": "A strong relationship is when two people can be themselves and still love each other.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00292",
+      "text": "Communication is key in every relationship.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00293",
+      "text": "Healthy relationships come from mutual care, respect, and kindness.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00294",
+      "text": "In relationships, the little things matter the most.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00295",
+      "text": "The best kind of relationship is one where you both grow together.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00296",
+      "text": "Love without respect is empty, but respect without love is hollow.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00297",
+      "text": "The best relationships are the ones you never saw coming.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00298",
+      "text": "True love in a relationship is the freedom to be yourself.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00299",
+      "text": "Relationships are a journey, not a destination.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00300",
+      "text": "The best relationship is one where both partners feel appreciated and understood.",
+      "author": null,
+      "category": "relationship"
+    },
+    {
+      "id": "cq-00301",
+      "text": "Respect yourself and others will respect you.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00302",
+      "text": "Respect is earned, not given.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00303",
+      "text": "The way you treat others is a reflection of your self-respect.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00304",
+      "text": "Respect is the foundation of every relationship.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00305",
+      "text": "Respect is one of the greatest expressions of love.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00306",
+      "text": "Respect others, even when they are different from you.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00307",
+      "text": "Respect is not something you demand, it’s something you earn.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00308",
+      "text": "Respect is a two-way street.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00309",
+      "text": "Respect people’s differences, for they are what make us unique.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00310",
+      "text": "Respect is not a sign of weakness, but of strength.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00311",
+      "text": "To earn respect, you must first give it.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00312",
+      "text": "Respecting someone’s opinion is an act of kindness.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00313",
+      "text": "Respect begins with self-respect.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00314",
+      "text": "Treat others the way you want to be treated.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00315",
+      "text": "Respect is recognizing the worth of others.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00316",
+      "text": "Respecting others’ feelings shows your maturity.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00317",
+      "text": "Respect is the cornerstone of peace and love.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00318",
+      "text": "Respect is something that grows with time, not force.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00319",
+      "text": "The first step to gaining respect is showing respect.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00320",
+      "text": "Respect is the ability to listen and understand another’s perspective.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00321",
+      "text": "Respect is a powerful force in human connection.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00322",
+      "text": "True respect means appreciating others for who they are.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00323",
+      "text": "Respect is the foundation of trust.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00324",
+      "text": "The best way to earn respect is to show it to others.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00325",
+      "text": "Respect yourself enough to walk away from anything that no longer serves you.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00326",
+      "text": "Respect for others is the key to harmony in life.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00327",
+      "text": "Respect the past, live the present, and plan the future.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00328",
+      "text": "Respect is a language everyone understands.",
+      "author": null,
+      "category": "respect"
+    },
+    {
+      "id": "cq-00329",
+      "text": "Sometimes, it's okay not to be okay.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00330",
+      "text": "The hardest part is letting go.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00331",
+      "text": "Tears are words the heart can’t express.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00332",
+      "text": "Sadness flies away on the wings of time.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00333",
+      "text": "It’s better to have loved and lost than never to have loved at all.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00334",
+      "text": "Grief is the price we pay for love.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00335",
+      "text": "Every heart has a pain, only the way of expression is different.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00336",
+      "text": "You never know how strong you are until being strong is your only choice.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00337",
+      "text": "Sometimes the people you love hurt you the most.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00338",
+      "text": "I never knew how strong I was until I had to forgive someone who wasn’t sorry.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00339",
+      "text": "It’s hard to forget someone who gave you so much to remember.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00340",
+      "text": "Your absence has gone through me like a needle, leaving me with this endless ache.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00341",
+      "text": "The greatest pain that comes from love is loving someone you can never have.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00342",
+      "text": "Loneliness is the human condition. No one is ever going to fill that space.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00343",
+      "text": "It’s sad when someone you know becomes someone you knew.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00344",
+      "text": "You can love someone so much… but you can never love them enough.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00345",
+      "text": "There are wounds that never show on the body that are deeper and more hurtful than anything that bleeds.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00346",
+      "text": "Sometimes, you need to cry to feel better.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00347",
+      "text": "The pain you feel today is the strength you feel tomorrow.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00348",
+      "text": "Sometimes, sadness is the only thing that makes us feel alive.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00349",
+      "text": "It hurts the most when the person who made you feel special, makes you feel so worthless.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00350",
+      "text": "Don’t cry because it’s over, smile because it happened.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00351",
+      "text": "When everything seems to be going against you, remember that the airplane takes off against the wind.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00352",
+      "text": "The scars you can't see are the hardest to heal.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00353",
+      "text": "I just want to be happy, but I keep feeling this emptiness inside.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00354",
+      "text": "It’s okay to feel broken, but don’t stay that way.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00355",
+      "text": "Some of the most painful scars are the ones that can’t be seen.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00356",
+      "text": "Grief never ends, but it changes.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00357",
+      "text": "Sadness is but a wall between two gardens.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00358",
+      "text": "Sometimes, we need to let go of the person we thought we’d always be with.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00359",
+      "text": "When life gives you a hundred reasons to cry, show life that you have a thousand reasons to smile.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00360",
+      "text": "The sorrow we feel when we lose a loved one is the price we pay to have had them in our lives.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00361",
+      "text": "I feel like I’m in the middle of nowhere, and no one’s coming to find me.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00362",
+      "text": "The only thing more exhausting than being sad is pretending that you’re not.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00363",
+      "text": "Sadness is the only feeling that stays with you longer than happiness.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00364",
+      "text": "When your heart is broken, the world feels like a much darker place.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00365",
+      "text": "It’s hard to forget someone who was once your everything.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00366",
+      "text": "Sometimes, the person you’d take a bullet for is the one behind the trigger.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00367",
+      "text": "Life is too short to be unhappy.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00368",
+      "text": "Sometimes it takes a great deal of courage to show your true feelings.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00369",
+      "text": "I’m not okay, but I will be.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00370",
+      "text": "Sometimes we need to stop trying so hard and let life unfold.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00371",
+      "text": "You can’t make someone love you, but you can make yourself stronger.",
+      "author": null,
+      "category": "sad"
+    },
+    {
+      "id": "cq-00372",
+      "text": "A smile is the shortest distance between two people.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00373",
+      "text": "Smile, it's the key that fits the lock of everybody's heart.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00374",
+      "text": "A smile can change the world, but don’t let the world change your smile.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00375",
+      "text": "A smile is happiness you'll find right under your nose.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00376",
+      "text": "A smile is a curve that sets everything straight.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00377",
+      "text": "Your smile is your logo. Your personality is your business card.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00378",
+      "text": "A smile is the universal welcome.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00379",
+      "text": "A smile is a light in the window of your face that tells people you’re home.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00380",
+      "text": "A smile can brighten the darkest day.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00381",
+      "text": "Smile, it’s free therapy.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00382",
+      "text": "A smile is the best makeup any girl can wear.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00383",
+      "text": "A smile is the most beautiful curve on a person’s body.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00384",
+      "text": "Smile, it’s contagious.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00385",
+      "text": "A smile is a sign of strength and positivity.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00386",
+      "text": "A smile can hide so much, but it also reveals so much.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00387",
+      "text": "A smile speaks louder than words.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00388",
+      "text": "Smile, and let the world wonder why.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00389",
+      "text": "A smile is an instant face-lift.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00390",
+      "text": "A smile is the most beautiful thing you can wear.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00391",
+      "text": "A smile is a light in your heart, reflected on your face.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00392",
+      "text": "A simple smile is the start of great things.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00393",
+      "text": "Let your smile change the world, but don’t let the world change your smile.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00394",
+      "text": "A smile is the ultimate weapon against the toughest challenges.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00395",
+      "text": "A smile is a powerful weapon; you can even conquer the world with it.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00396",
+      "text": "A smile will make you feel better and make others feel better too.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00397",
+      "text": "Keep smiling, because life is a beautiful thing.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00398",
+      "text": "Smile, and you’ll never know how much light you bring into the world.",
+      "author": null,
+      "category": "smile"
+    },
+    {
+      "id": "cq-00399",
+      "text": "Strength does not come from what you can do, it comes from overcoming the things you once thought you couldn’t.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00400",
+      "text": "Strength is not just physical; it’s the strength of the mind and spirit.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00401",
+      "text": "Strength grows in the moments when you think you can’t go on but you keep going anyway.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00402",
+      "text": "You never know how strong you are until being strong is your only choice.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00403",
+      "text": "True strength lies in the ability to endure and keep moving forward.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00404",
+      "text": "Strength is the ability to rise above.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00405",
+      "text": "With strength and persistence, you can overcome anything.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00406",
+      "text": "Strength is not measured by what you carry, but by what you are able to let go.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00407",
+      "text": "Strength comes from within; it's an attitude, not a body type.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00408",
+      "text": "The strongest people are those who can smile in the face of adversity.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00409",
+      "text": "Strength is the courage to keep fighting even when the battle is tough.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00410",
+      "text": "Strength is when you have the courage to show your vulnerability.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00411",
+      "text": "Strength is not about having power; it's about having resilience.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00412",
+      "text": "The greatest strength is the strength to forgive.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00413",
+      "text": "Strength is built through struggle, not comfort.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00414",
+      "text": "Strength is the ability to keep going when everything tells you to stop.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00415",
+      "text": "True strength comes from overcoming your fears.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00416",
+      "text": "Strength is being able to stand tall in your truth.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00417",
+      "text": "Strength is turning pain into power.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00418",
+      "text": "Strength is not the absence of fear, but the will to move forward despite it.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00419",
+      "text": "The strongest warriors are those who fight for peace.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00420",
+      "text": "Strength is being able to lift others up, even when you're struggling.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00421",
+      "text": "The strongest people are those who rise from their failures.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00422",
+      "text": "Strength doesn’t come from what you can do; it comes from overcoming things you thought you couldn’t.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00423",
+      "text": "Strength is having the courage to stand alone.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00424",
+      "text": "Strength is not defined by your victories, but how you overcome your defeats.",
+      "author": null,
+      "category": "strength"
+    },
+    {
+      "id": "cq-00425",
+      "text": "Success is not the key to happiness. Happiness is the key to success.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00426",
+      "text": "Success is the sum of small efforts, repeated day in and day out.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00427",
+      "text": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00428",
+      "text": "Success is achieved by developing our strengths, not by eliminating our weaknesses.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00429",
+      "text": "Success doesn’t come from what you do occasionally, it comes from what you do consistently.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00430",
+      "text": "Success is not about what you have, but who you become.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00431",
+      "text": "Success is the result of preparation, hard work, and learning from failure.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00432",
+      "text": "Success doesn’t come from what you do; it comes from what you’ve done consistently.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00433",
+      "text": "Success is being able to live your life your way.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00434",
+      "text": "Success is the progressive realization of a worthy goal.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00435",
+      "text": "Success is not just about reaching the top; it’s about enjoying the climb.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00436",
+      "text": "Success is making the most of the opportunities you’re given.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00437",
+      "text": "Success is not measured by what you accomplish, but by what you overcome.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00438",
+      "text": "Success is the ability to turn dreams into reality.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00439",
+      "text": "Success is finding satisfaction in what you do, no matter the outcome.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00440",
+      "text": "Success is a journey, not a destination.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00441",
+      "text": "Success is about finding balance in life and being content with where you are.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00442",
+      "text": "Success comes from perseverance, not perfection.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00443",
+      "text": "Success is the sum of the efforts, hard work, and determination put together.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00444",
+      "text": "Success is waking up every day with purpose and direction.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00445",
+      "text": "Success is believing in yourself when others don’t.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00446",
+      "text": "Success is the reward for those who refuse to quit.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00447",
+      "text": "Success is about setting goals and then working every day to achieve them.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00448",
+      "text": "Success is not defined by wealth, but by the happiness and fulfillment it brings.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00449",
+      "text": "Success is overcoming the obstacles that prevent you from reaching your true potential.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00450",
+      "text": "Success is finding joy in the process, not just the outcome.",
+      "author": null,
+      "category": "success"
+    },
+    {
+      "id": "cq-00451",
+      "text": "Faith is taking the first step even when you don’t see the whole staircase.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00452",
+      "text": "With faith, all things are possible.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00453",
+      "text": "Faith is the strength by which a shattered world shall emerge into the light.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00454",
+      "text": "Faith is believing in things when common sense tells you not to.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00455",
+      "text": "Let your faith be bigger than your fear.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00456",
+      "text": "When you have faith, anything is possible.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00457",
+      "text": "Faith makes all things possible.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00458",
+      "text": "Faith is not about everything turning out okay, it’s about being okay no matter how things turn out.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00459",
+      "text": "The moment you give up is the moment you let someone else win.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00460",
+      "text": "Faith is the bird that feels the light and sings when the dawn is still dark.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00461",
+      "text": "Trust in the Lord with all your heart.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00462",
+      "text": "Faith is seeing light with your heart when all your eyes see is darkness.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00463",
+      "text": "The strongest faith is the one that remains unwavering in the face of adversity.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00464",
+      "text": "Faith is the compass that guides us through life’s journey.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00465",
+      "text": "Your faith can move mountains.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00466",
+      "text": "A little faith can take you a long way.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00467",
+      "text": "Faith is the substance of things hoped for, the evidence of things not seen.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00468",
+      "text": "When you have faith, you have everything.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00469",
+      "text": "Let your faith be greater than your doubts.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00470",
+      "text": "Faith is not about what you can see; it’s about what you believe in.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00471",
+      "text": "Faith can move mountains, but don’t be surprised if God hands you a shovel.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00472",
+      "text": "Your faith can be stronger than your fear.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00473",
+      "text": "Believe in yourself, and all that you are. Know that there is something inside you that is greater than any obstacle.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00474",
+      "text": "Faith is like Wi-Fi: it’s invisible, but it has the power to connect you to what you need.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00475",
+      "text": "Where there is faith, there is hope.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00476",
+      "text": "Faith is the bridge between where I am and the place God is taking me.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00477",
+      "text": "With faith, you don’t need to see the whole path, just take the first step.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00478",
+      "text": "Faith is the lens through which we see the impossible as possible.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00479",
+      "text": "Faith is the light that never goes out.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00480",
+      "text": "A person who has faith has everything they need.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00481",
+      "text": "Faith does not make things easy, it makes them possible.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00482",
+      "text": "Faith sees the invisible, believes the incredible, and receives the impossible.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00483",
+      "text": "Faith allows us to live in peace amidst life’s storms.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00484",
+      "text": "Faith is not about everything being perfect, but trusting that everything is going to be okay.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00485",
+      "text": "Faith is the key to unlocking the door to the impossible.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00486",
+      "text": "Faith is the foundation that helps us rise above our circumstances.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00487",
+      "text": "Through faith, we can achieve the extraordinary.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00488",
+      "text": "Trust God’s plan, even when you don’t understand it.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00489",
+      "text": "In times of trial, faith is what holds us together.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00490",
+      "text": "When in doubt, let your faith guide you.",
+      "author": null,
+      "category": "faith"
+    },
+    {
+      "id": "cq-00491",
+      "text": "The only way to do great work is to love what you do.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00492",
+      "text": "Believe you can and you’re halfway there.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00493",
+      "text": "Your time is limited, so don’t waste it living someone else’s life.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00494",
+      "text": "Dream big and dare to fail.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00495",
+      "text": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00496",
+      "text": "The best way to predict the future is to create it.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00497",
+      "text": "It always seems impossible until it’s done.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00498",
+      "text": "What you get by achieving your goals is not as important as what you become by achieving your goals.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00499",
+      "text": "Act as if what you do makes a difference. It does.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00500",
+      "text": "Don’t watch the clock; do what it does. Keep going.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00501",
+      "text": "Success doesn’t come from what you do occasionally, it comes from what you do consistently.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00502",
+      "text": "You are never too old to set another goal or to dream a new dream.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00503",
+      "text": "Your life does not get better by chance, it gets better by change.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00504",
+      "text": "Success is the sum of small efforts, repeated day in and day out.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00505",
+      "text": "The harder you work for something, the greater you’ll feel when you achieve it.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00506",
+      "text": "Don’t stop when you’re tired, stop when you’re done.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00507",
+      "text": "Success is not in what you have, but who you are.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00508",
+      "text": "Life is 10% what happens to us and 90% how we react to it.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00509",
+      "text": "The only limit to our realization of tomorrow is our doubts of today.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00510",
+      "text": "Don’t be pushed around by the fears in your mind. Be led by the dreams in your heart.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00511",
+      "text": "Everything you’ve ever wanted is on the other side of fear.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00512",
+      "text": "Success is not about being the best, but being better than you were yesterday.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00513",
+      "text": "Don’t wait for opportunity. Create it.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00514",
+      "text": "Believe in yourself and all that you are. Know that there is something inside you that is greater than any obstacle.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00515",
+      "text": "Hardships often prepare ordinary people for an extraordinary destiny.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00516",
+      "text": "The only impossible journey is the one you never begin.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00517",
+      "text": "Success doesn’t just find you. You have to go out and get it.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00518",
+      "text": "Success is what happens after you have survived all of your mistakes.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00519",
+      "text": "Life is what we make it, always has been, always will be.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00520",
+      "text": "Success is the ability to go from one failure to another with no loss of enthusiasm.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00521",
+      "text": "The future belongs to those who believe in the beauty of their dreams.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00522",
+      "text": "Don’t be afraid to give up the good to go for the great.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00523",
+      "text": "Believe in the possibility of what you can achieve.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00524",
+      "text": "Life is not about waiting for the storm to pass, it’s about learning to dance in the rain.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00525",
+      "text": "The only thing standing between you and your goal is the story you keep telling yourself.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00526",
+      "text": "Success is not how high you have climbed, but how you make a positive difference to the world.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00527",
+      "text": "Great things never come from comfort zones.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00528",
+      "text": "In the middle of every difficulty lies opportunity.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00529",
+      "text": "Opportunities don’t happen, you create them.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00530",
+      "text": "A year from now, you may wish you had started today.",
+      "author": null,
+      "category": "inspirational"
+    },
+    {
+      "id": "cq-00531",
+      "text": "Gratitude turns what we have into enough.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00532",
+      "text": "The more thankful you are, the more you will have to be thankful for.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00533",
+      "text": "A thankful heart is not only the greatest virtue, but the parent of all the other virtues.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00534",
+      "text": "Gratitude is the fairest blossom which springs from the soul.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00535",
+      "text": "Be thankful for what you have; you'll end up having more.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00536",
+      "text": "Gratitude is not only the greatest of virtues but the parent of all the others.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00537",
+      "text": "Thankfulness is the beginning of gratitude.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00538",
+      "text": "The thankful receiver bears a plentiful harvest.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00539",
+      "text": "Gratitude is the most exquisite form of courtesy.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00540",
+      "text": "Gratitude is the sign of noble souls.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00541",
+      "text": "A heart full of gratitude is the key to a life full of joy.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00542",
+      "text": "When you are grateful, fear disappears and abundance appears.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00543",
+      "text": "Gratitude is the memory of the heart.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00544",
+      "text": "Thankfulness brings happiness, and happiness brings more to be thankful for.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00545",
+      "text": "Gratitude unlocks the fullness of life.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00546",
+      "text": "In every moment, be thankful for what you have.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00547",
+      "text": "Thankfulness is the foundation for true happiness.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00548",
+      "text": "Gratitude is the best attitude.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00549",
+      "text": "A thankful mind is a magnet for blessings.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00550",
+      "text": "Be thankful for the little things.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00551",
+      "text": "Gratitude is not only a feeling, but a way of life.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00552",
+      "text": "The secret to having it all is knowing you already do.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00553",
+      "text": "Gratitude is the antidote to negative emotions.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00554",
+      "text": "When you feel thankful, everything seems brighter.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00555",
+      "text": "Gratitude helps us focus on what we have, not what we lack.",
+      "author": null,
+      "category": "thankful"
+    },
+    {
+      "id": "cq-00556",
+      "text": "Truth is not always beautiful, but it is always right.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00557",
+      "text": "The truth will set you free, but first it will make you miserable.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00558",
+      "text": "In a world of lies, truth is the greatest treasure.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00559",
+      "text": "Truth is like the sun. You can shut it out for a time, but it ain't going away.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00560",
+      "text": "The truth is rarely pure and never simple.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00561",
+      "text": "Truth is the most valuable thing we have. Let us economize it.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00562",
+      "text": "Honesty is the first chapter in the book of wisdom.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00563",
+      "text": "The truth may hurt for a little while, but a lie hurts forever.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00564",
+      "text": "Truth does not change according to our ability to stomach it.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00565",
+      "text": "Truth is powerful and it prevails.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00566",
+      "text": "Seek the truth, and the truth will find you.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00567",
+      "text": "The truth is not always popular, but it is always right.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00568",
+      "text": "Truth never damages a cause that is just.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00569",
+      "text": "There is nothing more powerful than the truth.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00570",
+      "text": "Truth is the foundation of all knowledge.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00571",
+      "text": "Truth is the soul of the universe.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00572",
+      "text": "Truth is the enemy of illusion.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00573",
+      "text": "Truth is often uncomfortable, but it’s always necessary.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00574",
+      "text": "Truth shines through when you least expect it.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00575",
+      "text": "The truth will always reveal itself, even if hidden for a time.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00576",
+      "text": "A lie has no power in the face of truth.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00577",
+      "text": "Truth is the cornerstone of integrity.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00578",
+      "text": "The truth is like a lion; you don’t have to defend it, let it loose and it will defend itself.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00579",
+      "text": "The truth is the bridge to personal freedom.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00580",
+      "text": "Truth will always rise above the noise of deception.",
+      "author": null,
+      "category": "truth"
+    },
+    {
+      "id": "cq-00581",
+      "text": "Wisdom begins in wonder.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00582",
+      "text": "The only true wisdom is in knowing you know nothing.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00583",
+      "text": "Wisdom is the reward for surviving our own stupidity.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00584",
+      "text": "Knowledge speaks, but wisdom listens.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00585",
+      "text": "A fool thinks himself to be wise, but a wise man knows himself to be a fool.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00586",
+      "text": "Wisdom is not a product of schooling, but of the lifelong attempt to acquire it.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00587",
+      "text": "Wisdom is the ability to see beyond the obvious.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00588",
+      "text": "The wise man does at once what the fool does finally.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00589",
+      "text": "Wisdom comes from experience, not age.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00590",
+      "text": "Wisdom is learning what to overlook.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00591",
+      "text": "Patience is the companion of wisdom.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00592",
+      "text": "Wisdom is knowing when to speak and when to remain silent.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00593",
+      "text": "Wisdom is the daughter of experience.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00594",
+      "text": "In seeking wisdom, we must be willing to let go of ignorance.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00595",
+      "text": "A wise man never knows all, only fools know everything.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00596",
+      "text": "The older I grow, the more I realize the value of wisdom.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00597",
+      "text": "Wisdom is the power to put our time and our knowledge to the proper use.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00598",
+      "text": "True wisdom comes from within.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00599",
+      "text": "Wisdom is the art of living in harmony with the world around us.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00600",
+      "text": "Wisdom is the light that shines in the darkest places.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00601",
+      "text": "Wisdom is a treasure that is always within reach.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00602",
+      "text": "Wisdom is when you know what to say and when to remain quiet.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00603",
+      "text": "A wise person knows the limitations of their knowledge.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00604",
+      "text": "True wisdom is realizing that you don’t know it all.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00605",
+      "text": "Wisdom is the key to inner peace.",
+      "author": null,
+      "category": "wisdom"
+    },
+    {
+      "id": "cq-00606",
+      "text": "The best way to predict the future is to create it.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00607",
+      "text": "Success doesn’t come from what you do occasionally, it comes from what you do consistently.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00608",
+      "text": "Don’t wait for opportunity. Create it.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00609",
+      "text": "Believe you can and you're halfway there.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00610",
+      "text": "The only limit to our realization of tomorrow is our doubts of today.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00611",
+      "text": "Dream big, work hard, stay focused.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00612",
+      "text": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00613",
+      "text": "You are capable of more than you know.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00614",
+      "text": "Great things never come from comfort zones.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00615",
+      "text": "Push yourself, because no one else is going to do it for you.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00616",
+      "text": "The harder you work for something, the greater you'll feel when you achieve it.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00617",
+      "text": "Do something today that your future self will thank you for.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00618",
+      "text": "The only way to do great work is to love what you do.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00619",
+      "text": "Don’t stop when you’re tired. Stop when you’re done.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00620",
+      "text": "It always seems impossible until it’s done.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00621",
+      "text": "Success is the sum of small efforts, repeated day in and day out.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00622",
+      "text": "Failure is not the opposite of success; it’s part of success.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00623",
+      "text": "You don’t have to be great to start, but you have to start to be great.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00624",
+      "text": "Success is not how high you have climbed, but how you make a positive difference to the world.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00625",
+      "text": "Hardships often prepare ordinary people for an extraordinary destiny.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00626",
+      "text": "Opportunities don't happen, you create them.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00627",
+      "text": "Work hard in silence, let success be your noise.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00628",
+      "text": "Success doesn’t come to you, you go to it.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00629",
+      "text": "Keep going. Everything you need will come to you at the perfect time.",
+      "author": null,
+      "category": "motivational"
+    },
+    {
+      "id": "cq-00630",
+      "text": "Life is 10% what happens to us and 90% how we react to it.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00631",
+      "text": "In the end, we only regret the chances we didn’t take.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00632",
+      "text": "The purpose of life is not to be happy, but to be useful.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00633",
+      "text": "Live the life you have imagined.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00634",
+      "text": "Don’t count the days, make the days count.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00635",
+      "text": "Life isn’t about waiting for the storm to pass, it’s about learning to dance in the rain.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00636",
+      "text": "Life is short, and it is up to you to make it sweet.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00637",
+      "text": "Don’t just exist, live.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00638",
+      "text": "In three words I can sum up everything I’ve learned about life: it goes on.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00639",
+      "text": "The best way to predict your future is to create it.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00640",
+      "text": "Every day is a new opportunity to change your life.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00641",
+      "text": "Your life does not get better by chance, it gets better by change.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00642",
+      "text": "The only impossible journey is the one you never begin.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00643",
+      "text": "A person who never made a mistake never tried anything new.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00644",
+      "text": "Life is a one-time offer, use it well.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00645",
+      "text": "Life is what happens when you’re busy making other plans.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00646",
+      "text": "The good life is one inspired by love and guided by knowledge.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00647",
+      "text": "Life is about making an impact, not making an income.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00648",
+      "text": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00649",
+      "text": "The longer I live, the more I realize the impact of attitude on life.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00650",
+      "text": "Success is not measured by what you accomplish, but by the opposition you have encountered.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00651",
+      "text": "Life isn’t about finding yourself, it’s about creating yourself.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00652",
+      "text": "The meaning of life is to give life meaning.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00653",
+      "text": "Life is not measured by the number of breaths we take, but by the moments that take our breath away.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00654",
+      "text": "To live is the rarest thing in the world. Most people exist, that is all.",
+      "author": null,
+      "category": "life"
+    },
+    {
+      "id": "cq-00655",
+      "text": "Each morning we are born again. What we do today matters most.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00656",
+      "text": "Wake up with determination. Go to bed with satisfaction.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00657",
+      "text": "The morning was full of sunlight and hope.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00658",
+      "text": "Every morning is a new beginning.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00659",
+      "text": "Start your day with a smile and positive thoughts.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00660",
+      "text": "Today’s a new day. Get out there and make the most of it.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00661",
+      "text": "The sun is shining, and it’s a new day to be alive.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00662",
+      "text": "Rise up and attack the day with enthusiasm.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00663",
+      "text": "The early morning has gold in its mouth.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00664",
+      "text": "Let today be the start of something new.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00665",
+      "text": "Good morning! Have a blessed day full of love and success.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00666",
+      "text": "Today will be what you make it, so make it awesome.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00667",
+      "text": "With the new day comes new strength and new thoughts.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00668",
+      "text": "A new day is a new beginning. Make the most of it.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00669",
+      "text": "Morning is a reminder that every day is a new beginning.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00670",
+      "text": "Rise up and shine; the world is waiting for your light.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00671",
+      "text": "Each day is a chance to begin again.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00672",
+      "text": "Start your day with gratitude, and the rest will follow.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00673",
+      "text": "A positive mindset in the morning will set the tone for the day.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00674",
+      "text": "Good morning! Let your light shine bright today.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00675",
+      "text": "The morning is the most important part of the day. Make it count.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00676",
+      "text": "Make your morning count, and the rest of the day will follow.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00677",
+      "text": "Wake up with purpose and passion, and the world will respond.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00678",
+      "text": "Every morning is a fresh start. Embrace it!",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00679",
+      "text": "The morning is a gift; that’s why it’s called the present.",
+      "author": null,
+      "category": "morning"
+    },
+    {
+      "id": "cq-00680",
+      "text": "Today is a new beginning, embrace it.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00681",
+      "text": "You are stronger than you think.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00682",
+      "text": "Small steps lead to big changes.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00683",
+      "text": "Happiness is a choice, choose it every day.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00684",
+      "text": "Believe in your potential, it's limitless.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00685",
+      "text": "Dream big, work hard, stay humble.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00686",
+      "text": "Your light shines brightest when you believe in yourself.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00687",
+      "text": "With each challenge, you grow stronger.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00688",
+      "text": "The journey is just as important as the destination.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00689",
+      "text": "Every day is a chance to rewrite your story.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00690",
+      "text": "You are worthy of all the success you desire.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00691",
+      "text": "A positive mindset brings endless possibilities.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00692",
+      "text": "Keep going, you're closer than you think.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00693",
+      "text": "Growth happens outside your comfort zone.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00694",
+      "text": "You have the power to create your own happiness.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00695",
+      "text": "Embrace today with open arms and a grateful heart.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00696",
+      "text": "Your potential is greater than any fear.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00697",
+      "text": "Let your courage speak louder than your doubts.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00698",
+      "text": "Every setback is a setup for a comeback.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00699",
+      "text": "You are capable of amazing things.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00700",
+      "text": "Strength grows in moments of struggle.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00701",
+      "text": "You are the architect of your own future.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00702",
+      "text": "Success starts with believing in yourself.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00703",
+      "text": "Positivity is contagious, spread it everywhere.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00704",
+      "text": "Chase your dreams, not approval.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00705",
+      "text": "The best is yet to come.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00706",
+      "text": "Great things never come from staying in your comfort zone.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00707",
+      "text": "The road to success is always under construction.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00708",
+      "text": "You are more than enough.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00709",
+      "text": "Believe in the magic of new beginnings.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00710",
+      "text": "Every morning is a new opportunity to grow.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00711",
+      "text": "You are capable of overcoming anything.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00712",
+      "text": "One step at a time is still progress.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00713",
+      "text": "Don’t wait for the perfect moment; create it.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00714",
+      "text": "Trust yourself, and magic will follow.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00715",
+      "text": "In the middle of difficulty lies opportunity.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00716",
+      "text": "You are your greatest asset.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00717",
+      "text": "Challenges are stepping stones to greatness.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00718",
+      "text": "Rise above the storm, and you’ll find the sunshine.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00719",
+      "text": "You’ve got this, no matter what.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00720",
+      "text": "Positive thoughts create positive outcomes.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00721",
+      "text": "Success is not final, failure is not fatal, it’s the courage to continue that counts.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00722",
+      "text": "Every day is a second chance.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00723",
+      "text": "Believe you can, and you’re halfway there.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00724",
+      "text": "Your journey is as important as the goal.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00725",
+      "text": "Trust the process, and the results will follow.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00726",
+      "text": "The best view comes after the hardest climb.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00727",
+      "text": "You have the power to change your life today.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00728",
+      "text": "The only way out is through.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00729",
+      "text": "You are capable of achieving greatness.",
+      "author": null,
+      "category": "uplifting"
+    },
+    {
+      "id": "cq-00730",
+      "text": "Breathe. It's just a chapter, not your whole story.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00731",
+      "text": "Stress is a signal; pause, reflect, and reset.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00732",
+      "text": "Even storms eventually run out of rain.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00733",
+      "text": "You’ve handled hard things before; you can do it again.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00734",
+      "text": "Step back and watch the big picture unfold.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00735",
+      "text": "One small step forward is still progress.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00736",
+      "text": "Don’t let today’s stress steal tomorrow’s peace.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00737",
+      "text": "It’s okay to let go of what’s beyond your control.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00738",
+      "text": "Your best effort is enough, even if it feels small.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00739",
+      "text": "Let your strength surprise you when you least expect it.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00740",
+      "text": "Sometimes, doing nothing is the most productive thing.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00741",
+      "text": "Release what you can’t change; focus on what you can.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00742",
+      "text": "Give yourself grace—you're human, not a machine.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00743",
+      "text": "Pause, breathe, and remind yourself: 'I’m doing my best.'",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00744",
+      "text": "Your worth isn’t measured by your productivity.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00745",
+      "text": "Not everything needs to be figured out right now.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00746",
+      "text": "You’re allowed to take a break without guilt.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00747",
+      "text": "Stress is temporary; resilience is permanent.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00748",
+      "text": "You don’t have to have all the answers today.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00749",
+      "text": "Simplify your mind by focusing on the present moment.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00750",
+      "text": "Stress means you care; now, show that care to yourself.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00751",
+      "text": "Each deep breath is a step closer to calm.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00752",
+      "text": "Sometimes, the bravest thing you can do is rest.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00753",
+      "text": "Slow progress is still progress—celebrate it.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00754",
+      "text": "You are not your stress; you are so much more.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00755",
+      "text": "There’s beauty in imperfection and peace in acceptance.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00756",
+      "text": "Be kind to yourself—it’s a long journey, not a race.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00757",
+      "text": "Stress is a visitor, not a permanent resident.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00758",
+      "text": "Choose to respond with calm, not react with chaos.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00759",
+      "text": "You’re stronger than the storm you’re in.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00760",
+      "text": "Let go of what you can’t control, and embrace what you can.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00761",
+      "text": "This moment doesn’t define you; how you rise does.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00762",
+      "text": "A single act of kindness toward yourself can lighten the load.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00763",
+      "text": "The weight you carry doesn’t have to be borne alone.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00764",
+      "text": "Take it one breath, one moment, one step at a time.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00765",
+      "text": "You’ve made it through 100% of your hardest days.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00766",
+      "text": "Stress thrives in chaos; peace grows in clarity.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00767",
+      "text": "Pause and let your mind rest—clarity follows calm.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00768",
+      "text": "No feeling is final; this too shall pass.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00769",
+      "text": "Give yourself permission to let go of perfection.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00770",
+      "text": "Sometimes the best solution is to simply pause and reset.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00771",
+      "text": "Your peace is worth more than any deadline.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00772",
+      "text": "Be gentle with yourself; you’re doing the best you can.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00773",
+      "text": "One step back today doesn’t erase all your forward steps.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00774",
+      "text": "When you can’t control the waves, learn to surf.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00775",
+      "text": "Let today’s worries stay in today—tomorrow’s another chance.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00776",
+      "text": "Calm begins with a single intentional breath.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00777",
+      "text": "Don’t rush; good things take time, even peace.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00778",
+      "text": "Your well-being matters as much as the tasks ahead.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00779",
+      "text": "Take care of your soul, and the stress will start to fade.",
+      "author": null,
+      "category": "stressed"
+    },
+    {
+      "id": "cq-00780",
+      "text": "Anxiety is a wave; let it pass without resisting.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00781",
+      "text": "You are stronger than the thoughts trying to scare you.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00782",
+      "text": "Breathe deeply—calmness begins with your breath.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00783",
+      "text": "Your anxious mind doesn’t define your peaceful heart.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00784",
+      "text": "Focus on what you can control and let go of the rest.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00785",
+      "text": "It's okay to feel anxious; emotions are not permanent.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00786",
+      "text": "Be present—your power is in the now.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00787",
+      "text": "Take life moment by moment, not all at once.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00788",
+      "text": "You are not alone; many understand your journey.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00789",
+      "text": "Anxiety is loud, but your inner calm is louder.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00790",
+      "text": "Trust yourself; you’ve made it through before.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00791",
+      "text": "Every deep breath is a step closer to peace.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00792",
+      "text": "Allow yourself to slow down; there's no rush.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00793",
+      "text": "Anxious thoughts are clouds; let them drift by.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00794",
+      "text": "You deserve love and patience, even from yourself.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00795",
+      "text": "It’s okay to not have everything figured out right now.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00796",
+      "text": "Rest your mind; you are safe in this moment.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00797",
+      "text": "Turn your worries into a soft whisper by taking a break.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00798",
+      "text": "Your worth isn’t tied to how calm you feel.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00799",
+      "text": "Gentle progress is still progress; be proud of it.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00800",
+      "text": "Anxiety doesn’t mean weakness; it shows you care.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00801",
+      "text": "Let go of perfection; you’re already enough as you are.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00802",
+      "text": "You have permission to take things slow today.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00803",
+      "text": "Lean into the small joys—they're everywhere.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00804",
+      "text": "Your breath is a reset button; use it often.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00805",
+      "text": "A calm heart begins with a kind thought toward yourself.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00806",
+      "text": "Each worry fades when met with patience and understanding.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00807",
+      "text": "Anxious moments are temporary; they will pass.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00808",
+      "text": "You don’t have to face everything at once.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00809",
+      "text": "Give yourself the gift of rest, even if your mind is busy.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00810",
+      "text": "Courage is not the absence of anxiety but moving forward with it.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00811",
+      "text": "It’s okay to let go of what you can’t change.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00812",
+      "text": "Kindness to yourself is the best antidote to anxiety.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00813",
+      "text": "Your thoughts are not facts; let them float by.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00814",
+      "text": "Be here now—your peace lives in the present.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00815",
+      "text": "A single step forward is a triumph over anxiety.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00816",
+      "text": "You are bigger than the worries that cloud your day.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00817",
+      "text": "Speak to yourself as you would a dear friend.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00818",
+      "text": "It’s okay to pause and ground yourself when you need to.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00819",
+      "text": "Let yourself feel, but don’t let anxiety control your story.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00820",
+      "text": "Every moment is a chance to start fresh and breathe deeply.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00821",
+      "text": "You’re doing the best you can, and that’s enough.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00822",
+      "text": "The storm in your mind will pass; hold on to hope.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00823",
+      "text": "Your journey is unique; take it one step at a time.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00824",
+      "text": "Peace doesn’t mean no anxiety; it means not fearing it.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00825",
+      "text": "Anchor yourself to the present and let the worry fade.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00826",
+      "text": "You are capable of handling more than you realize.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00827",
+      "text": "Focus on what you can do now, not on the unknown ahead.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00828",
+      "text": "Choose calm over chaos; the choice is always yours.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00829",
+      "text": "Let go of judgment—feeling anxious is part of being human.",
+      "author": null,
+      "category": "anxious"
+    },
+    {
+      "id": "cq-00830",
+      "text": "Peace begins with a single deep breath.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00831",
+      "text": "The quiet within you is always waiting to be found.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00832",
+      "text": "Calm is not a place but a state of mind.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00833",
+      "text": "Embrace the stillness; it holds the answers you seek.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00834",
+      "text": "Let your thoughts drift like leaves on a gentle stream.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00835",
+      "text": "Breathe in serenity, and exhale the tension.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00836",
+      "text": "Your heart beats in a rhythm of natural calmness.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00837",
+      "text": "In the middle of chaos, find your inner sanctuary.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00838",
+      "text": "The world slows down when you let yourself be still.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00839",
+      "text": "Every moment of calm nourishes your soul.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00840",
+      "text": "Rest is a gift you give yourself; accept it freely.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00841",
+      "text": "Let the calmness of this moment wrap around you.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00842",
+      "text": "There’s no rush; life unfolds at its own pace.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00843",
+      "text": "A soft heart creates a peaceful mind.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00844",
+      "text": "Calm is a superpower that begins within.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00845",
+      "text": "Stillness speaks louder than any words ever can.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00846",
+      "text": "Relax your shoulders, unclench your jaw, and just breathe.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00847",
+      "text": "Tranquility blooms when you release the need to control.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00848",
+      "text": "You don’t need to fix everything; let calmness guide you.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00849",
+      "text": "Each exhale releases what no longer serves you.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00850",
+      "text": "Let the present moment hold you in its quiet embrace.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00851",
+      "text": "The sun sets every evening, reminding us to let go.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00852",
+      "text": "Allow yourself to rest; it’s the seed of renewal.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00853",
+      "text": "Silence is not empty; it’s full of peace.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00854",
+      "text": "When the noise fades, the beauty of calm emerges.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00855",
+      "text": "Nature’s rhythm reminds us to breathe and be still.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00856",
+      "text": "The most peaceful moments are found in simplicity.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00857",
+      "text": "Your calmness inspires calm in others around you.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00858",
+      "text": "Close your eyes and feel the weight of calm settle in.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00859",
+      "text": "Every breath you take is a moment to start anew.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00860",
+      "text": "When the mind is quiet, the heart can speak clearly.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00861",
+      "text": "Be as still as the mountain and as flowing as the river.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00862",
+      "text": "Let your thoughts rest as the night sky holds the stars.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00863",
+      "text": "Peace flows when you release the grip of worry.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00864",
+      "text": "The ocean’s waves remind us to surrender and flow.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00865",
+      "text": "Calmness is your birthright—reclaim it now.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00866",
+      "text": "A serene mind creates a harmonious life.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00867",
+      "text": "Inhale the peace of the earth, and exhale its beauty.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00868",
+      "text": "The softer you become, the stronger your calm grows.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00869",
+      "text": "Find the quiet between your thoughts and rest there.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00870",
+      "text": "Even the smallest moment of calm can shift your day.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00871",
+      "text": "Serenity is not a destination but a practice of letting go.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00872",
+      "text": "Let peace flow through you like a gentle breeze.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00873",
+      "text": "A calm mind is the foundation for clarity and strength.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00874",
+      "text": "Release what weighs you down, and rise in calmness.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00875",
+      "text": "The art of calm is simply learning to trust the moment.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00876",
+      "text": "Quiet your mind and listen to the wisdom of your soul.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00877",
+      "text": "Let the still waters of your inner peace carry you.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00878",
+      "text": "Every calm moment is a step closer to your true self.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00879",
+      "text": "In calmness, you’ll discover the beauty of simplicity.",
+      "author": null,
+      "category": "calm"
+    },
+    {
+      "id": "cq-00880",
+      "text": "Gratitude turns what we have into  enough.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00881",
+      "text": "Gratitude is not only the greatest of virtues but the parent of all others.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00882",
+      "text": "The more grateful I am, the more beauty I see.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00883",
+      "text": "Gratitude is the fairest blossom which springs from the soul.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00884",
+      "text": "Gratitude is a powerful catalyst for happiness. It’s the spark that lights a fire of joy in your soul.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00885",
+      "text": "When we give cheerfully and accept gratefully, everyone is blessed.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00886",
+      "text": "Acknowledging the good that you already have in your life is the foundation for all abundance.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00887",
+      "text": "Gratitude makes sense of our past, brings peace for today, and creates a vision for tomorrow.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00888",
+      "text": "Happiness cannot be traveled to, owned, earned, or worn. It is the spiritual experience of living every minute with love, grace, and gratitude.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00889",
+      "text": "Wear gratitude like a cloak and it will feed every corner of your life.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00890",
+      "text": "Gratitude is the healthiest of all human emotions. The more you express gratitude for what you have, the more likely you will have even more to express gratitude for.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00891",
+      "text": "Gratitude can transform common days into thanksgivings, turn routine jobs into joy, and change ordinary opportunities into blessings.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00892",
+      "text": "Gratitude is a currency that we can mint for ourselves and spend without fear of bankruptcy.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00893",
+      "text": "Gratitude opens the door, the power, the wisdom, the creativity of the universe.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00894",
+      "text": "Feeling gratitude and not expressing it is like wrapping a present and not giving it.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00895",
+      "text": "Gratitude turns a meal into a feast, a house into a home, a stranger into a friend.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00896",
+      "text": "Gratitude is wine for the soul. Go on. Get drunk.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00897",
+      "text": "Silent gratitude isn’t very much use to anyone.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00898",
+      "text": "Enjoy the little things, for one day you may look back and realize they  were the big things.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00899",
+      "text": "Gratitude unlocks the fullness of life. It turns what we have into enough, and more.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00900",
+      "text": "Let gratitude be the pillow upon which you kneel to say your nightly prayer.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00901",
+      "text": "Gratitude is the single most important ingredient to living a successful and fulfilled life.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00902",
+      "text": "We can only be said to be alive in those moments when our hearts are conscious of our treasures.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00903",
+      "text": "Gratitude is the sign of noble souls.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00904",
+      "text": "The real gift of gratitude is that the more grateful you are, the more present you become.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00905",
+      "text": "Cultivate the habit of being grateful for every good thing that comes to you.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00906",
+      "text": "In ordinary life, we hardly realize that we receive a great deal more than we give, and that it is only with gratitude that life becomes rich.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00907",
+      "text": "Gratitude is the music of the heart, when its chords are swept by the breeze of kindness.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00908",
+      "text": "Nothing is more honorable than a grateful heart.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00909",
+      "text": "Every morning, I wake up and think about ten different things I am thankful for, in an attempt to fill my heart with gratitude.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00910",
+      "text": "Gratitude is a divine emotion: It fills the heart, but not to bursting; it warms it, but not to fever.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00911",
+      "text": "Gratitude is the art of painting an adversity into a lovely picture.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00912",
+      "text": "When you are grateful, fear disappears and abundance appears.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00913",
+      "text": "Train yourself never to put off the word or action for the expression of gratitude.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00914",
+      "text": "Let us rise up and be thankful, for if we didn’t learn a lot today, at least we learned a little.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00915",
+      "text": "Appreciation can make a day, even change a life. Your willingness to put it into words is all that is necessary.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00916",
+      "text": "There is a calmness to a life lived in gratitude, a quiet joy.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00917",
+      "text": "Gratitude changes the pangs of memory into a tranquil joy.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00918",
+      "text": "As we express our gratitude, we must never forget that the highest appreciation is not to utter words, but to live by them.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00919",
+      "text": "No duty is more urgent than giving thanks.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00920",
+      "text": "Gratitude is the closest thing to beauty manifested in an emotion.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00921",
+      "text": "Gratitude makes you realize the good things in your life.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00922",
+      "text": "Gratitude builds a bridge to abundance.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00923",
+      "text": "The deepest craving of human nature is the need to be appreciated.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00924",
+      "text": "Do not spoil what you have by desiring what you have not; remember that what you now have was once among the things you only hoped for.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00925",
+      "text": "Being thankful is not always experienced as a natural state of existence; we must work at it, akin to a type of strength training for the heart.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00926",
+      "text": "Gratitude is like a magnet; the more grateful you are, the more you will receive to be grateful for.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00927",
+      "text": "The soul that gives thanks can find comfort in everything; the soul that complains can find comfort in nothing.",
+      "author": null,
+      "category": "gratitude"
+    },
+    {
+      "id": "cq-00928",
+      "text": "Gratitude creates a vision of our future while embracing the reality of the present.",
+      "author": null,
+      "category": "gratitude"
+    }
+  ]
+}

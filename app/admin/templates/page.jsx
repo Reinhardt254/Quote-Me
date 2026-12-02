@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Plus, Trash2 } from "lucide-react";
 import QuoteCanvas from "@/components/quote/QuoteCanvas";
+import { QuoteCardSkeletonGrid } from "@/components/quote/QuoteCardSkeleton";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -30,23 +31,29 @@ const CATEGORIES = TEMPLATE_CATEGORIES.filter((c) => c.key !== "all");
 export default function AdminTemplatesPage() {
   const [templates, setTemplates] = useState([]);
   const [images, setImages] = useState([]);
+  const [loading, setLoading] = useState(true);
   const [openCreate, setOpenCreate] = useState(false);
   const [creating, setCreating] = useState(false);
   const [draft, setDraft] = useState({
     name: "",
     description: "",
-    layoutKey: "classic",
+    layoutKey: "brutalist",
     category: "minimal",
     defaultImageId: "none",
   });
 
   const load = async () => {
-    const [templatesRes, imagesRes] = await Promise.all([
-      fetch("/api/admin/templates"),
-      fetch("/api/admin/images"),
-    ]);
-    setTemplates(templatesRes.ok ? await templatesRes.json() : []);
-    setImages(imagesRes.ok ? await imagesRes.json() : []);
+    setLoading(true);
+    try {
+      const [templatesRes, imagesRes] = await Promise.all([
+        fetch("/api/admin/templates"),
+        fetch("/api/admin/images"),
+      ]);
+      setTemplates(templatesRes.ok ? await templatesRes.json() : []);
+      setImages(imagesRes.ok ? await imagesRes.json() : []);
+    } finally {
+      setLoading(false);
+    }
   };
 
   useEffect(() => {
@@ -89,7 +96,7 @@ export default function AdminTemplatesPage() {
       setDraft({
         name: "",
         description: "",
-        layoutKey: "classic",
+        layoutKey: "brutalist",
         category: "minimal",
         defaultImageId: "none",
       });
@@ -231,6 +238,9 @@ export default function AdminTemplatesPage() {
         </Dialog>
       </div>
 
+      {loading ? (
+        <QuoteCardSkeletonGrid count={4} />
+      ) : (
       <div className="grid gap-5 xl:grid-cols-2">
         {templates.map((template) => (
           <Card key={template.id}>
@@ -367,6 +377,7 @@ export default function AdminTemplatesPage() {
           </Card>
         ))}
       </div>
+      )}
     </div>
   );
 }

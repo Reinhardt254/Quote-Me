@@ -1,8 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Search, Star } from "lucide-react";
+import ListPagination from "@/components/ListPagination";
+import { TableRowSkeleton } from "@/components/quote/QuoteCardSkeleton";
 import {
   Table,
   TableBody,
@@ -11,7 +13,6 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -21,37 +22,74 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { stripHtml } from "@/lib/sanitize-html";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
+
+const PAGE_SIZE = 12;
 
 export default function AdminQuotesPage() {
   const [quotes, setQuotes] = useState([]);
   const [templates, setTemplates] = useState([]);
   const [search, setSearch] = useState("");
+  const [debouncedSearch, setDebouncedSearch] = useState("");
+  const [page, setPage] = useState(1);
+  const [total, setTotal] = useState(0);
+  const [totalPages, setTotalPages] = useState(1);
+  const [loading, setLoading] = useState(true);
 
-  const load = async () => {
-    const [quotesRes, templatesRes] = await Promise.all([
-      fetch("/api/prompt?all=1"),
-      fetch("/api/admin/templates"),
-    ]);
-    setQuotes(quotesRes.ok ? await quotesRes.json() : []);
-    setTemplates(templatesRes.ok ? await templatesRes.json() : []);
+  useEffect(() => {
+    const timer = setTimeout(() => setDebouncedSearch(search), 250);
+    return () => clearTimeout(timer);
+  }, [search]);
+
+  useEffect(() => {
+    setPage(1);
+  }, [debouncedSearch]);
+
+  useEffect(() => {
+    fetch("/api/admin/templates")
+      .then((res) => (res.ok ? res.json() : []))
+      .then((data) => setTemplates(Array.isArray(data) ? data : []))
+      .catch(() => {});
+  }, []);
+
+  const load = async (signal) => {
+    setLoading(true);
+    const params = new URLSearchParams({
+      all: "1",
+      page: String(page),
+      pageSize: String(PAGE_SIZE),
+    });
+    if (debouncedSearch.trim()) params.set("q", debouncedSearch.trim());
+
+    try {
+      const quotesRes = await fetch(`/api/prompt?${params.toString()}`, {
+        signal,
+      });
+      if (!quotesRes.ok) return;
+      const data = await quotesRes.json();
+      if (Array.isArray(data)) {
+        setQuotes(data);
+        setTotal(data.length);
+        setTotalPages(1);
+      } else {
+        setQuotes(Array.isArray(data.items) ? data.items : []);
+        setTotal(Number(data.total) || 0);
+        setTotalPages(Number(data.totalPages) || 1);
+      }
+    } catch (error) {
+      if (error.name !== "AbortError") console.error(error);
+    } finally {
+      setLoading(false);
+    }
   };
 
   useEffect(() => {
-    load();
-  }, []);
-
-  const filtered = useMemo(() => {
-    const q = search.trim().toLowerCase();
-    if (!q) return quotes;
-    return quotes.filter(
-      (item) =>
-        item.prompt?.toLowerCase().includes(q) ||
-        item.tag?.toLowerCase().includes(q) ||
-        item.creator?.username?.toLowerCase().includes(q)
-    );
-  }, [quotes, search]);
+    const controller = new AbortController();
+    load(controller.signal);
+    return () => controller.abort();
+  }, [page, debouncedSearch]);
 
   const patchQuote = async (quoteId, patch, message) => {
     const response = await fetch(`/api/prompt/${quoteId}`, {
@@ -113,99 +151,112 @@ export default function AdminQuotesPage() {
             </TableRow>
           </TableHeader>
           <TableBody>
-            {filtered.map((quote) => (
-              <TableRow key={quote._id}>
-                <TableCell className="max-w-xs truncate font-medium">
-                  {quote.prompt}
-                </TableCell>
-                <TableCell>
-                  {quote.creator?.username || quote.creator?.email}
-                </TableCell>
-                <TableCell>
-                  <Button
-                    type="button"
-                    size="xs"
-                    variant={
-                      quote.status === "published" ? "secondary" : "outline"
-                    }
-                    onClick={() =>
-                      patchQuote(
-                        quote._id,
-                        {
-                          status:
+            {loading
+              ? Array.from({ length: 6 }).map((_, i) => (
+                  <TableRowSkeleton key={i} cols={5} />
+                ))
+              : quotes.map((quote) => (
+                  <TableRow key={quote._id}>
+                    <TableCell className="max-w-xs truncate font-medium">
+                      {stripHtml(quote.prompt)}
+                    </TableCell>
+                    <TableCell>
+                      {quote.creator?.username || quote.creator?.email}
+                    </TableCell>
+                    <TableCell>
+                      <Button
+                        type="button"
+                        size="xs"
+                        variant={
+                          quote.status === "published" ? "secondary" : "outline"
+                        }
+                        onClick={() =>
+                          patchQuote(
+                            quote._id,
+                            {
+                              status:
+                                quote.status === "published"
+                                  ? "draft"
+                                  : "published",
+                            },
                             quote.status === "published"
-                              ? "draft"
-                              : "published",
-                        },
-                        quote.status === "published"
-                          ? "Moved to draft"
-                          : "Published"
-                      )
-                    }
-                  >
-                    {quote.status === "published" ? "Published" : "Draft"}
-                  </Button>
-                </TableCell>
-                <TableCell>
-                  <Select
-                    value={quote.templateId || "none"}
-                    onValueChange={(value) =>
-                      patchQuote(
-                        quote._id,
-                        { templateId: value === "none" ? null : value },
-                        "Template updated"
-                      )
-                    }
-                  >
-                    <SelectTrigger className="w-[160px]">
-                      <SelectValue placeholder="Template" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="none">None</SelectItem>
-                      {templates.map((template) => (
-                        <SelectItem key={template.id} value={template.id}>
-                          {template.name}
-                        </SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
-                </TableCell>
-                <TableCell className="space-x-1.5 whitespace-nowrap text-right">
-                  <Button
-                    size="sm"
-                    variant={quote.featured ? "default" : "outline"}
-                    onClick={() =>
-                      patchQuote(
-                        quote._id,
-                        { featured: !quote.featured },
-                        quote.featured ? "Unfeatured" : "Pinned as Featured"
-                      )
-                    }
-                    title="Pin as Featured Quote of the Day"
-                  >
-                    <Star
-                      className={cn(
-                        "size-3.5",
-                        quote.featured && "fill-current"
-                      )}
-                    />
-                  </Button>
-                  <Button asChild size="sm" variant="outline">
-                    <Link href={`/dashboard/quotes/${quote._id}`}>Edit</Link>
-                  </Button>
-                  <Button
-                    size="sm"
-                    variant="destructive"
-                    onClick={() => handleDelete(quote._id)}
-                  >
-                    Delete
-                  </Button>
-                </TableCell>
-              </TableRow>
-            ))}
+                              ? "Moved to draft"
+                              : "Published"
+                          )
+                        }
+                      >
+                        {quote.status === "published" ? "Published" : "Draft"}
+                      </Button>
+                    </TableCell>
+                    <TableCell>
+                      <Select
+                        value={quote.templateId || "none"}
+                        onValueChange={(value) =>
+                          patchQuote(
+                            quote._id,
+                            { templateId: value === "none" ? null : value },
+                            "Template updated"
+                          )
+                        }
+                      >
+                        <SelectTrigger className="w-[160px]">
+                          <SelectValue placeholder="Template" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="none">None</SelectItem>
+                          {templates.map((template) => (
+                            <SelectItem key={template.id} value={template.id}>
+                              {template.name}
+                            </SelectItem>
+                          ))}
+                        </SelectContent>
+                      </Select>
+                    </TableCell>
+                    <TableCell className="space-x-1.5 whitespace-nowrap text-right">
+                      <Button
+                        size="sm"
+                        variant={quote.featured ? "default" : "outline"}
+                        onClick={() =>
+                          patchQuote(
+                            quote._id,
+                            { featured: !quote.featured },
+                            quote.featured ? "Unfeatured" : "Pinned as Featured"
+                          )
+                        }
+                        title="Pin as Featured Quote of the Day"
+                      >
+                        <Star
+                          className={cn(
+                            "size-3.5",
+                            quote.featured && "fill-current"
+                          )}
+                        />
+                      </Button>
+                      <Button asChild size="sm" variant="outline">
+                        <Link href={`/dashboard/quotes/${quote._id}`}>Edit</Link>
+                      </Button>
+                      <Button
+                        size="sm"
+                        variant="destructive"
+                        onClick={() => handleDelete(quote._id)}
+                      >
+                        Delete
+                      </Button>
+                    </TableCell>
+                  </TableRow>
+                ))}
           </TableBody>
         </Table>
       </div>
+
+      {!loading ? (
+        <ListPagination
+          page={page}
+          totalPages={totalPages}
+          total={total}
+          onPageChange={setPage}
+        />
+      ) : null}
     </div>
   );
 }

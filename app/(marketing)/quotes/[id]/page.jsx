@@ -89,7 +89,7 @@ export default function QuoteDetailPage() {
   }
 
   const creatorHandle = post.creator?.username || "creator";
-  const layoutKey = post.template?.layoutKey || "classic";
+  const layoutKey = post.template?.layoutKey || "brutalist";
   const aspectRatio = post.aspectRatio || "1:1";
 
   const handleDownload = async (format) => {

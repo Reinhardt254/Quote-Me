@@ -19,6 +19,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { downloadQuoteImage } from "@/lib/download-quote";
+import { stripHtml } from "@/lib/sanitize-html";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 
@@ -45,7 +46,7 @@ const PromptCard = ({
   const exportRef = useRef(null);
 
   const creator = post.creator;
-  const layoutKey = post.template?.layoutKey || "classic";
+  const layoutKey = post.template?.layoutKey || "brutalist";
   const aspectRatio = post.aspectRatio || "1:1";
   const canManage =
     session?.user?.id === String(creator?._id) &&
@@ -53,8 +54,9 @@ const PromptCard = ({
 
   const handleCopy = () => {
     setCopied(true);
+    const plain = stripHtml(post.prompt);
     navigator.clipboard.writeText(
-      post.author ? `${post.prompt} — ${post.author}` : post.prompt
+      post.author ? `${plain} — ${post.author}` : plain
     );
     toast.success("Quote text copied");
     setTimeout(() => setCopied(false), 1200);

@@ -10,6 +10,13 @@ import { cn } from "@/lib/utils";
 
 const HERO_PRESETS = [
   {
+    key: "brutalist",
+    label: "Brutalist",
+    image: "/library/library-08.jpg",
+    palette: "brand",
+    fontFamily: "display",
+  },
+  {
     key: "editorial",
     label: "Editorial",
     image: "/library/library-06.jpg",
@@ -24,13 +31,6 @@ const HERO_PRESETS = [
     fontFamily: "sans",
   },
   {
-    key: "brutalist",
-    label: "Brutalist",
-    image: "/library/library-08.jpg",
-    palette: "brand",
-    fontFamily: "display",
-  },
-  {
     key: "social",
     label: "Social Note",
     image: "/library/library-07.jpg",
@@ -40,7 +40,7 @@ const HERO_PRESETS = [
 ];
 
 export default function HeroStudioPreview() {
-  const [activeKey, setActiveKey] = useState("editorial");
+  const [activeKey, setActiveKey] = useState("brutalist");
   const [quoteText, setQuoteText] = useState(
     "Great writing deserves visuals that stop the scroll."
   );
@@ -84,6 +84,7 @@ export default function HeroStudioPreview() {
         styleConfig={{
           fontFamily: preset.fontFamily,
           palette: preset.palette,
+          imageScale: 1.25,
         }}
         className="mx-auto max-w-none"
       />

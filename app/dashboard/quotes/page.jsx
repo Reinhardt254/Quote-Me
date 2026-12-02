@@ -1,10 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { FolderPlus, Search } from "lucide-react";
 import PromptCard from "@/components/PromptCard";
+import ListPagination from "@/components/ListPagination";
+import { QuoteCardSkeletonGrid } from "@/components/quote/QuoteCardSkeleton";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -17,6 +19,8 @@ import {
 import { useSession } from "@lib/auth-client";
 import { toast } from "sonner";
 
+const PAGE_SIZE = 12;
+
 export default function MyQuotesPage() {
   const router = useRouter();
   const { data: session } = useSession();
@@ -25,33 +29,66 @@ export default function MyQuotesPage() {
   const [collections, setCollections] = useState([]);
   const [statusFilter, setStatusFilter] = useState("all");
   const [search, setSearch] = useState("");
+  const [debouncedSearch, setDebouncedSearch] = useState("");
+  const [page, setPage] = useState(1);
+  const [total, setTotal] = useState(0);
+  const [totalPages, setTotalPages] = useState(1);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setDebouncedSearch(search), 250);
+    return () => clearTimeout(timer);
+  }, [search]);
+
+  useEffect(() => {
+    setPage(1);
+  }, [statusFilter, debouncedSearch]);
 
   useEffect(() => {
     if (!userId) return;
-    const load = async () => {
-      const [postsRes, colRes] = await Promise.all([
-        fetch(`/api/users/${userId}/posts`),
-        fetch("/api/collections"),
-      ]);
-      setPosts(postsRes.ok ? await postsRes.json() : []);
-      setCollections(colRes.ok ? await colRes.json() : []);
-    };
-    load();
+    fetch("/api/collections")
+      .then((res) => (res.ok ? res.json() : []))
+      .then((data) => setCollections(Array.isArray(data) ? data : []))
+      .catch(() => {});
   }, [userId]);
 
-  const filtered = useMemo(() => {
-    return posts.filter((post) => {
-      const statusOk =
-        statusFilter === "all" || (post.status || "published") === statusFilter;
-      const q = search.trim().toLowerCase();
-      const searchOk =
-        !q ||
-        post.prompt?.toLowerCase().includes(q) ||
-        post.tag?.toLowerCase().includes(q) ||
-        post.author?.toLowerCase().includes(q);
-      return statusOk && searchOk;
-    });
-  }, [posts, statusFilter, search]);
+  useEffect(() => {
+    if (!userId) return;
+    const controller = new AbortController();
+    const load = async () => {
+      setLoading(true);
+      const params = new URLSearchParams({
+        page: String(page),
+        pageSize: String(PAGE_SIZE),
+      });
+      if (debouncedSearch.trim()) params.set("q", debouncedSearch.trim());
+      if (statusFilter !== "all") params.set("status", statusFilter);
+
+      try {
+        const postsRes = await fetch(
+          `/api/users/${userId}/posts?${params.toString()}`,
+          { signal: controller.signal }
+        );
+        if (!postsRes.ok) return;
+        const data = await postsRes.json();
+        if (Array.isArray(data)) {
+          setPosts(data);
+          setTotal(data.length);
+          setTotalPages(1);
+        } else {
+          setPosts(Array.isArray(data.items) ? data.items : []);
+          setTotal(Number(data.total) || 0);
+          setTotalPages(Number(data.totalPages) || 1);
+        }
+      } catch (error) {
+        if (error.name !== "AbortError") console.error(error);
+      } finally {
+        setLoading(false);
+      }
+    };
+    load();
+    return () => controller.abort();
+  }, [userId, page, debouncedSearch, statusFilter]);
 
   const handleDelete = async (post) => {
     const confirmed = confirm("Delete this quote?");
@@ -135,45 +172,58 @@ export default function MyQuotesPage() {
         </div>
       </div>
 
-      <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-        {filtered.map((post) => (
-          <PromptCard
-            key={post._id}
-            post={post}
-            handleEdit={() => router.push(`/dashboard/quotes/${post._id}`)}
-            handleDelete={handleDelete}
-            handleDuplicate={handleDuplicate}
-            extraActions={
-              collections.length > 0 ? (
-                <Select
-                  value="pick"
-                  onValueChange={(colId) =>
-                    handleAddToCollection(post._id, colId)
-                  }
-                >
-                  <SelectTrigger className="h-7 w-[140px] text-xs">
-                    <FolderPlus className="size-3.5" />
-                    <SelectValue placeholder="Add to folder" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="pick" disabled>
-                      Add to folder
-                    </SelectItem>
-                    {collections.map((col) => (
-                      <SelectItem key={col.id} value={col.id}>
-                        {col.name}
+      {loading ? (
+        <QuoteCardSkeletonGrid count={6} />
+      ) : (
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          {posts.map((post) => (
+            <PromptCard
+              key={post._id}
+              post={post}
+              handleEdit={() => router.push(`/dashboard/quotes/${post._id}`)}
+              handleDelete={handleDelete}
+              handleDuplicate={handleDuplicate}
+              extraActions={
+                collections.length > 0 ? (
+                  <Select
+                    value="pick"
+                    onValueChange={(colId) =>
+                      handleAddToCollection(post._id, colId)
+                    }
+                  >
+                    <SelectTrigger className="h-7 w-[140px] text-xs">
+                      <FolderPlus className="size-3.5" />
+                      <SelectValue placeholder="Add to folder" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="pick" disabled>
+                        Add to folder
                       </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
-              ) : null
-            }
-          />
-        ))}
-      </div>
+                      {collections.map((col) => (
+                        <SelectItem key={col.id} value={col.id}>
+                          {col.name}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                ) : null
+              }
+            />
+          ))}
+        </div>
+      )}
 
-      {filtered.length === 0 ? (
+      {!loading && posts.length === 0 ? (
         <p className="text-sm text-muted-foreground">No quotes to show.</p>
+      ) : null}
+
+      {!loading ? (
+        <ListPagination
+          page={page}
+          totalPages={totalPages}
+          total={total}
+          onPageChange={setPage}
+        />
       ) : null}
     </div>
   );

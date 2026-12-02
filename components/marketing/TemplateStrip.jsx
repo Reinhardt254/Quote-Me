@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import QuoteCanvas from "@/components/quote/QuoteCanvas";
+import { Skeleton } from "@/components/ui/skeleton";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -15,13 +16,19 @@ const SAMPLE =
 const TemplateStrip = ({ limit = 6 }) => {
   const { data: session } = useSession();
   const [templates, setTemplates] = useState([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const load = async () => {
-      const response = await fetch("/api/templates");
-      if (!response.ok) return;
-      const data = await response.json();
-      setTemplates(Array.isArray(data) ? data : []);
+      setLoading(true);
+      try {
+        const response = await fetch("/api/templates");
+        if (!response.ok) return;
+        const data = await response.json();
+        setTemplates(Array.isArray(data) ? data : []);
+      } finally {
+        setLoading(false);
+      }
     };
     load();
   }, []);
@@ -62,46 +69,58 @@ const TemplateStrip = ({ limit = 6 }) => {
       </div>
 
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-        {visible.map((template) => (
-          <Card
-            key={template.id}
-            className="flex flex-col overflow-hidden transition hover:shadow-md"
-          >
-            <CardHeader className="pb-3">
-              <div className="flex items-center justify-between gap-2">
-                <CardTitle className="text-lg">{template.name}</CardTitle>
-                <Badge variant="outline" className="capitalize">
-                  {template.category}
-                </Badge>
-              </div>
-              <p className="text-sm text-muted-foreground">
-                {template.description}
-              </p>
-            </CardHeader>
-            <CardContent className="flex flex-1 flex-col gap-4">
-              <QuoteCanvas
-                prompt={SAMPLE}
-                author="Quote-Me"
-                tag="love"
-                image={template.defaultImage?.url || ""}
-                layoutKey={template.layoutKey}
-                className="mx-auto max-w-none"
-              />
-              <Button asChild variant="outline" size="sm" className="mt-auto">
-                <Link
-                  href={
-                    session?.user
-                      ? `/dashboard/quotes/new?template=${template.slug}`
-                      : `/playground?template=${template.slug}`
-                  }
-                >
-                  Use {template.name}
-                  <ArrowRight className="size-3.5" />
-                </Link>
-              </Button>
-            </CardContent>
-          </Card>
-        ))}
+        {loading
+          ? Array.from({ length: limit || 6 }).map((_, i) => (
+              <Card key={i} className="overflow-hidden">
+                <CardHeader className="space-y-2 pb-3">
+                  <Skeleton className="h-5 w-1/2" />
+                  <Skeleton className="h-4 w-3/4" />
+                </CardHeader>
+                <CardContent>
+                  <Skeleton className="aspect-square w-full" />
+                </CardContent>
+              </Card>
+            ))
+          : visible.map((template) => (
+              <Card
+                key={template.id}
+                className="flex flex-col overflow-hidden transition hover:shadow-md"
+              >
+                <CardHeader className="pb-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <CardTitle className="text-lg">{template.name}</CardTitle>
+                    <Badge variant="outline" className="capitalize">
+                      {template.category}
+                    </Badge>
+                  </div>
+                  <p className="text-sm text-muted-foreground">
+                    {template.description}
+                  </p>
+                </CardHeader>
+                <CardContent className="flex flex-1 flex-col gap-4">
+                  <QuoteCanvas
+                    prompt={SAMPLE}
+                    author="Quote-Me"
+                    tag="love"
+                    image={template.defaultImage?.url || ""}
+                    layoutKey={template.layoutKey}
+                    className="mx-auto max-w-none"
+                  />
+                  <Button asChild variant="outline" size="sm" className="mt-auto">
+                    <Link
+                      href={
+                        session?.user
+                          ? `/dashboard/quotes/new?template=${template.slug}`
+                          : `/playground?template=${template.slug}`
+                      }
+                    >
+                      Use {template.name}
+                      <ArrowRight className="size-3.5" />
+                    </Link>
+                  </Button>
+                </CardContent>
+              </Card>
+            ))}
       </div>
     </section>
   );

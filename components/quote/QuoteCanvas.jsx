@@ -8,6 +8,11 @@ import {
   normalizeStyleConfig,
   PALETTE_PRESETS,
 } from "@/lib/quote-presets";
+import {
+  isProbablyHtml,
+  sanitizeQuoteHtml,
+  stripHtml,
+} from "@/lib/sanitize-html";
 
 function TagChip({ tag, style, className }) {
   if (!tag) return null;
@@ -43,6 +48,27 @@ function AuthorLine({ author, style, className }) {
 }
 
 function QuoteBody({ prompt, fontSize, align, className, style }) {
+  const raw = prompt || "";
+  const html = isProbablyHtml(raw) ? sanitizeQuoteHtml(raw) : "";
+  const plain = stripHtml(raw) || "Your quote will appear here…";
+
+  if (html && html.replace(/<[^>]+>/g, "").trim()) {
+    return (
+      <div
+        style={{
+          fontSize: `${Math.round(fontSize)}px`,
+          textAlign: align,
+          ...style,
+        }}
+        className={cn(
+          "quote-rich-body min-w-0 max-w-full break-words font-medium leading-[1.28] [overflow-wrap:anywhere] [&_h1]:mb-2 [&_h1]:text-[1.15em] [&_h1]:font-bold [&_h2]:mb-2 [&_h2]:text-[1.08em] [&_h2]:font-bold [&_h3]:mb-1 [&_h3]:font-semibold [&_p]:mb-2 [&_p:last-child]:mb-0",
+          className
+        )}
+        dangerouslySetInnerHTML={{ __html: html }}
+      />
+    );
+  }
+
   return (
     <p
       style={{
@@ -55,7 +81,7 @@ function QuoteBody({ prompt, fontSize, align, className, style }) {
         className
       )}
     >
-      {prompt || "Your quote will appear here…"}
+      {plain}
     </p>
   );
 }
@@ -79,9 +105,14 @@ function CanvasArt({
   const charLen = (prompt || "").length;
   const lengthMult = charLen > 180 ? 0.78 : charLen > 120 ? 0.88 : 1;
   const scaleFactor = cfg.fontSizeScale * ratioMult * lengthMult;
+  const imageScale = cfg.imageScale || 1.25;
   const alignItems = cfg.align === "center" ? "items-center text-center" : "";
   const rootStyle = { fontFamily: font.fontFamily };
   const creatorName = creator?.username || cfg.watermarkText || "quoteme";
+  const photoImgStyle = {
+    transform: `scale(${imageScale})`,
+    transformOrigin: "center center",
+  };
 
   switch (layoutKey) {
     case "gradient":
@@ -155,6 +186,7 @@ function CanvasArt({
             <img
               src={image}
               alt=""
+              style={photoImgStyle}
               className="absolute inset-0 h-full w-full object-cover"
               crossOrigin="anonymous"
             />
@@ -197,6 +229,7 @@ function CanvasArt({
               <img
                 src={image}
                 alt=""
+                style={photoImgStyle}
                 className="absolute inset-0 h-full w-full object-cover"
                 crossOrigin="anonymous"
               />
@@ -236,9 +269,9 @@ function CanvasArt({
           style={{
             ...rootStyle,
             backgroundColor: palette.paper,
-            borderColor: palette.accent,
+            boxShadow: `inset 0 0 0 12px ${palette.accent}`,
           }}
-          className="relative flex h-full w-full flex-col justify-between border-[12px] p-[72px]"
+          className="relative flex h-full w-full flex-col justify-between p-[72px]"
         >
           <p
             style={{ color: palette.secondary }}
@@ -378,12 +411,16 @@ function CanvasArt({
           className="relative flex h-full w-full items-center justify-center p-[68px]"
         >
           <div className="flex h-full w-full flex-col justify-between bg-white p-[44px] pb-[56px] shadow-[0_24px_60px_rgba(0,0,0,0.12)] ring-1 ring-black/5">
-            <div className="relative h-[54%] w-full overflow-hidden bg-neutral-200">
+            <div
+              className="relative w-full overflow-hidden bg-neutral-200"
+              style={{ height: `${Math.min(62, 54 * imageScale)}%` }}
+            >
               {image ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   src={image}
                   alt=""
+                  style={photoImgStyle}
                   className="absolute inset-0 h-full w-full object-cover"
                   crossOrigin="anonymous"
                 />
@@ -421,7 +458,11 @@ function CanvasArt({
             <img
               src={image}
               alt=""
-              className="absolute inset-0 h-full w-full scale-105 object-cover blur-[6px]"
+              style={{
+                ...photoImgStyle,
+                transform: `scale(${Math.max(imageScale, 1.05)})`,
+              }}
+              className="absolute inset-0 h-full w-full object-cover blur-[6px]"
               crossOrigin="anonymous"
             />
           ) : null}
@@ -508,6 +549,7 @@ function CanvasArt({
             <img
               src={image}
               alt=""
+              style={photoImgStyle}
               className="absolute inset-0 h-full w-full object-cover grayscale contrast-125"
               crossOrigin="anonymous"
             />
@@ -628,11 +670,15 @@ function CanvasArt({
           className="relative flex h-full w-full flex-col justify-between p-[86px]"
         >
           {image ? (
-            <div className="relative mb-8 h-[32%] shrink-0 overflow-hidden rounded-[28px]">
+            <div
+              className="relative mb-8 shrink-0 overflow-hidden rounded-[28px]"
+              style={{ height: `${Math.min(58, 45 * imageScale)}%` }}
+            >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={image}
                 alt=""
+                style={photoImgStyle}
                 className="absolute inset-0 h-full w-full object-cover"
                 crossOrigin="anonymous"
               />
@@ -671,7 +717,7 @@ const QuoteCanvas = forwardRef(function QuoteCanvas(
     author = "",
     tag = "",
     image = "",
-    layoutKey = "classic",
+    layoutKey = "brutalist",
     aspectRatio = "1:1",
     styleConfig = null,
     creator = null,
@@ -684,6 +730,10 @@ const QuoteCanvas = forwardRef(function QuoteCanvas(
   const dims = getAspectDimensions(aspectRatio);
   const shellRef = useRef(null);
   const [scale, setScale] = useState(null);
+  const borderedLayout =
+    layoutKey === "editorial" ||
+    layoutKey === "brutalist" ||
+    layoutKey === "accentbar";
 
   useLayoutEffect(() => {
     if (isExport) return undefined;
@@ -710,7 +760,7 @@ const QuoteCanvas = forwardRef(function QuoteCanvas(
       author={author}
       tag={tag}
       image={image}
-      layoutKey={layoutKey || "classic"}
+      layoutKey={layoutKey || "brutalist"}
       aspectRatio={dims.key}
       styleConfig={styleConfig}
       creator={creator}
@@ -721,10 +771,7 @@ const QuoteCanvas = forwardRef(function QuoteCanvas(
     return (
       <div
         ref={ref}
-        className={cn(
-          "overflow-hidden bg-white shadow-sm ring-1 ring-border",
-          className
-        )}
+        className={cn("overflow-hidden bg-white", className)}
         style={{ width: dims.width, height: dims.height }}
         data-quote-canvas
       >
@@ -737,7 +784,8 @@ const QuoteCanvas = forwardRef(function QuoteCanvas(
     <div
       ref={shellRef}
       className={cn(
-        "relative w-full max-w-md overflow-hidden rounded-xl bg-muted/30 shadow-sm ring-1 ring-border",
+        "relative w-full max-w-md bg-muted/30 shadow-sm ring-1 ring-border",
+        borderedLayout ? "overflow-visible rounded-none" : "overflow-hidden rounded-xl",
         dims.aspectClass,
         className
       )}
@@ -745,7 +793,8 @@ const QuoteCanvas = forwardRef(function QuoteCanvas(
       <div
         ref={ref}
         className={cn(
-          "absolute left-0 top-0 origin-top-left overflow-hidden bg-white transition-opacity",
+          "absolute left-0 top-0 origin-top-left bg-white transition-opacity",
+          borderedLayout ? "overflow-visible" : "overflow-hidden",
           scale ? "opacity-100" : "opacity-0"
         )}
         style={{

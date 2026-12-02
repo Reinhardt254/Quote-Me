@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { QuoteCardSkeletonGrid } from "@/components/quote/QuoteCardSkeleton";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -25,10 +26,16 @@ export default function AdminImagesPage() {
   const [category, setCategory] = useState("nature");
   const [filterCategory, setFilterCategory] = useState("all");
   const [uploading, setUploading] = useState(false);
+  const [loading, setLoading] = useState(true);
 
   const load = async () => {
-    const response = await fetch("/api/admin/images");
-    setImages(response.ok ? await response.json() : []);
+    setLoading(true);
+    try {
+      const response = await fetch("/api/admin/images");
+      setImages(response.ok ? await response.json() : []);
+    } finally {
+      setLoading(false);
+    }
   };
 
   useEffect(() => {
@@ -150,41 +157,45 @@ export default function AdminImagesPage() {
         ))}
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {filtered.map((image) => (
-          <Card key={image.id} className="overflow-hidden">
-            <div className="relative aspect-square bg-muted">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={image.url}
-                alt={image.alt}
-                className="h-full w-full object-cover"
-              />
-              <Badge
-                variant="secondary"
-                className="absolute right-2 top-2 capitalize"
-              >
-                {image.category || "general"}
-              </Badge>
-            </div>
-            <CardContent className="flex flex-col gap-3 p-4">
-              <div>
-                <p className="font-medium">{image.title}</p>
-                <p className="truncate text-xs text-muted-foreground">
-                  {image.url}
-                </p>
+      {loading ? (
+        <QuoteCardSkeletonGrid count={8} />
+      ) : (
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {filtered.map((image) => (
+            <Card key={image.id} className="overflow-hidden">
+              <div className="relative aspect-square bg-muted">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={image.url}
+                  alt={image.alt}
+                  className="h-full w-full object-cover"
+                />
+                <Badge
+                  variant="secondary"
+                  className="absolute right-2 top-2 capitalize"
+                >
+                  {image.category || "general"}
+                </Badge>
               </div>
-              <Button
-                variant="destructive"
-                size="sm"
-                onClick={() => handleDelete(image.id)}
-              >
-                Delete
-              </Button>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
+              <CardContent className="flex flex-col gap-3 p-4">
+                <div>
+                  <p className="font-medium">{image.title}</p>
+                  <p className="truncate text-xs text-muted-foreground">
+                    {image.url}
+                  </p>
+                </div>
+                <Button
+                  variant="destructive"
+                  size="sm"
+                  onClick={() => handleDelete(image.id)}
+                >
+                  Delete
+                </Button>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

@@ -120,12 +120,20 @@ const IMAGES = [
 
 const TEMPLATES = [
   {
+    slug: "brutalist",
+    name: "Brutalist",
+    layoutKey: "brutalist",
+    category: "bold",
+    description: "Heavy black frame with hard offset orange shadow",
+    sortOrder: 1,
+  },
+  {
     slug: "classic",
     name: "Classic",
     layoutKey: "classic",
     category: "minimal",
     description: "White card, black type, orange rule, green tag",
-    sortOrder: 1,
+    sortOrder: 2,
   },
   {
     slug: "gradient",
@@ -133,7 +141,7 @@ const TEMPLATES = [
     layoutKey: "gradient",
     category: "bold",
     description: "Green-to-yellow wash behind the quote",
-    sortOrder: 2,
+    sortOrder: 3,
   },
   {
     slug: "poster",
@@ -141,7 +149,7 @@ const TEMPLATES = [
     layoutKey: "poster",
     category: "bold",
     description: "Black field, white type, orange highlight",
-    sortOrder: 3,
+    sortOrder: 4,
   },
   {
     slug: "overlay",
@@ -149,7 +157,7 @@ const TEMPLATES = [
     layoutKey: "overlay",
     category: "photo",
     description: "Full-bleed photo with a dark scrim",
-    sortOrder: 4,
+    sortOrder: 5,
   },
   {
     slug: "split",
@@ -157,7 +165,7 @@ const TEMPLATES = [
     layoutKey: "split",
     category: "photo",
     description: "Photo beside the quote copy",
-    sortOrder: 5,
+    sortOrder: 6,
   },
   {
     slug: "editorial",
@@ -165,7 +173,7 @@ const TEMPLATES = [
     layoutKey: "editorial",
     category: "editorial",
     description: "Large quote, green kicker, thin orange frame",
-    sortOrder: 6,
+    sortOrder: 7,
   },
   {
     slug: "social",
@@ -173,7 +181,7 @@ const TEMPLATES = [
     layoutKey: "social",
     category: "social",
     description: "Creator handle card designed for X and Threads",
-    sortOrder: 7,
+    sortOrder: 8,
   },
   {
     slug: "quotemark",
@@ -181,7 +189,7 @@ const TEMPLATES = [
     layoutKey: "quotemark",
     category: "editorial",
     description: "Oversized quotation mark behind crisp serif typography",
-    sortOrder: 8,
+    sortOrder: 9,
   },
   {
     slug: "polaroid",
@@ -189,7 +197,7 @@ const TEMPLATES = [
     layoutKey: "polaroid",
     category: "photo",
     description: "Warm instant-photo frame with caption below",
-    sortOrder: 9,
+    sortOrder: 10,
   },
   {
     slug: "glass",
@@ -197,14 +205,6 @@ const TEMPLATES = [
     layoutKey: "glass",
     category: "photo",
     description: "Frosted translucent card floating over your photo",
-    sortOrder: 10,
-  },
-  {
-    slug: "brutalist",
-    name: "Brutalist",
-    layoutKey: "brutalist",
-    category: "bold",
-    description: "Heavy black frame with hard offset orange shadow",
     sortOrder: 11,
   },
   {

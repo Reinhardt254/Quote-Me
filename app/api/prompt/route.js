@@ -15,8 +15,12 @@ export const GET = async (req) => {
     const templateId = searchParams.get("templateId") || undefined;
     const q = searchParams.get("q") || undefined;
     const sort = searchParams.get("sort") || "newest";
+    const pageParam = searchParams.get("page");
+    const pageSizeParam =
+      searchParams.get("pageSize") || searchParams.get("limit");
+    const wantsPagination = pageParam != null || pageSizeParam != null;
 
-    const prompts = await listQuotes({
+    const result = await listQuotes({
       includeDrafts: includeAll,
       featuredOnly,
       tag,
@@ -24,9 +28,20 @@ export const GET = async (req) => {
       q,
       sort,
       viewerUserId: currentUser?.id || null,
+      ...(wantsPagination
+        ? {
+            page: Number(pageParam || 1),
+            pageSize: Number(pageSizeParam || 12),
+          }
+        : {}),
     });
 
-    return Response.json(prompts);
+    if (wantsPagination && result && !Array.isArray(result)) {
+      return Response.json(result);
+    }
+
+    // Backward-compatible array response when page/limit omitted
+    return Response.json(Array.isArray(result) ? result : result.items);
   } catch (error) {
     console.error(error);
     return new Response("Failed to fetch all prompts", { status: 500 });

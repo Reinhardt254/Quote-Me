@@ -4,6 +4,8 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { Flame, Search, Sparkles } from "lucide-react";
 import PromptCard from "@/components/PromptCard";
+import ListPagination from "@/components/ListPagination";
+import { QuoteCardSkeletonGrid } from "@/components/quote/QuoteCardSkeleton";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -15,13 +17,19 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 
+const PAGE_SIZE = 12;
+
 export default function ExplorePage() {
   const [posts, setPosts] = useState([]);
   const [templates, setTemplates] = useState([]);
   const [search, setSearch] = useState("");
+  const [debouncedSearch, setDebouncedSearch] = useState("");
   const [selectedTag, setSelectedTag] = useState("");
   const [selectedTemplateId, setSelectedTemplateId] = useState("all");
   const [sort, setSort] = useState("newest");
+  const [page, setPage] = useState(1);
+  const [total, setTotal] = useState(0);
+  const [totalPages, setTotalPages] = useState(1);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -32,11 +40,23 @@ export default function ExplorePage() {
   }, []);
 
   useEffect(() => {
+    const timer = setTimeout(() => setDebouncedSearch(search), 250);
+    return () => clearTimeout(timer);
+  }, [search]);
+
+  useEffect(() => {
+    setPage(1);
+  }, [debouncedSearch, selectedTag, selectedTemplateId, sort]);
+
+  useEffect(() => {
     const controller = new AbortController();
     const load = async () => {
       setLoading(true);
-      const params = new URLSearchParams();
-      if (search.trim()) params.set("q", search.trim());
+      const params = new URLSearchParams({
+        page: String(page),
+        pageSize: String(PAGE_SIZE),
+      });
+      if (debouncedSearch.trim()) params.set("q", debouncedSearch.trim());
       if (selectedTag) params.set("tag", selectedTag);
       if (selectedTemplateId !== "all") {
         params.set("templateId", selectedTemplateId);
@@ -49,7 +69,15 @@ export default function ExplorePage() {
         });
         if (!response.ok) return;
         const data = await response.json();
-        setPosts(Array.isArray(data) ? data : []);
+        if (Array.isArray(data)) {
+          setPosts(data);
+          setTotal(data.length);
+          setTotalPages(1);
+        } else {
+          setPosts(Array.isArray(data.items) ? data.items : []);
+          setTotal(Number(data.total) || 0);
+          setTotalPages(Number(data.totalPages) || 1);
+        }
       } catch (error) {
         if (error.name !== "AbortError") console.error(error);
       } finally {
@@ -58,7 +86,7 @@ export default function ExplorePage() {
     };
     load();
     return () => controller.abort();
-  }, [search, selectedTag, selectedTemplateId, sort]);
+  }, [debouncedSearch, selectedTag, selectedTemplateId, sort, page]);
 
   const popularTags = useMemo(() => {
     const counts = new Map();
@@ -98,7 +126,6 @@ export default function ExplorePage() {
         </Button>
       </div>
 
-      {/* FILTER BAR */}
       <div className="mb-6 grid gap-3 rounded-xl border bg-card p-4 md:grid-cols-[1fr_200px_180px]">
         <div className="relative">
           <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
@@ -139,7 +166,6 @@ export default function ExplorePage() {
         </Select>
       </div>
 
-      {/* TAG PILLS */}
       {popularTags.length > 0 || selectedTag ? (
         <div className="mb-8 flex flex-wrap items-center gap-2">
           <Button
@@ -167,7 +193,7 @@ export default function ExplorePage() {
       ) : null}
 
       {loading ? (
-        <p className="text-sm text-muted-foreground">Loading posters…</p>
+        <QuoteCardSkeletonGrid count={6} />
       ) : posts.length === 0 ? (
         <div className="rounded-xl border bg-card p-10 text-center">
           <p className="font-medium">No quotes matched your filters.</p>
@@ -185,17 +211,25 @@ export default function ExplorePage() {
           </Button>
         </div>
       ) : (
-        <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
-          {posts.map((post) => (
-            <PromptCard
-              key={post._id}
-              post={post}
-              handleTagClick={(t) =>
-                setSelectedTag(t.replace(/^#/, "").trim().toLowerCase())
-              }
-            />
-          ))}
-        </div>
+        <>
+          <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+            {posts.map((post) => (
+              <PromptCard
+                key={post._id}
+                post={post}
+                handleTagClick={(t) =>
+                  setSelectedTag(t.replace(/^#/, "").trim().toLowerCase())
+                }
+              />
+            ))}
+          </div>
+          <ListPagination
+            page={page}
+            totalPages={totalPages}
+            total={total}
+            onPageChange={setPage}
+          />
+        </>
       )}
     </section>
   );

@@ -11,16 +11,23 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
+import { TableRowSkeleton } from "@/components/quote/QuoteCardSkeleton";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
 
 export default function AdminUsersPage() {
   const [users, setUsers] = useState([]);
+  const [loading, setLoading] = useState(true);
 
   const load = async () => {
-    const res = await fetch("/api/admin/users");
-    setUsers(res.ok ? await res.json() : []);
+    setLoading(true);
+    try {
+      const res = await fetch("/api/admin/users");
+      setUsers(res.ok ? await res.json() : []);
+    } finally {
+      setLoading(false);
+    }
   };
 
   useEffect(() => {
@@ -63,50 +70,54 @@ export default function AdminUsersPage() {
             </TableRow>
           </TableHeader>
           <TableBody>
-            {users.map((u) => (
-              <TableRow key={u.id}>
-                <TableCell>
-                  <p className="font-medium">{u.name}</p>
-                  <p className="text-xs text-muted-foreground">{u.email}</p>
-                </TableCell>
-                <TableCell>
-                  {u.username ? (
-                    <Link
-                      href={`/u/${encodeURIComponent(u.username)}`}
-                      className="text-primary hover:underline"
-                    >
-                      @{u.username}
-                    </Link>
-                  ) : (
-                    "—"
-                  )}
-                </TableCell>
-                <TableCell>{u.quoteCount}</TableCell>
-                <TableCell>
-                  <Badge
-                    variant={u.role === "admin" ? "default" : "outline"}
-                    className="gap-1 capitalize"
-                  >
-                    {u.role === "admin" ? (
-                      <Shield className="size-3" />
-                    ) : (
-                      <User className="size-3" />
-                    )}
-                    {u.role}
-                  </Badge>
-                </TableCell>
-                <TableCell className="text-right">
-                  <Button
-                    type="button"
-                    size="sm"
-                    variant="outline"
-                    onClick={() => toggleRole(u)}
-                  >
-                    {u.role === "admin" ? "Revoke admin" : "Make admin"}
-                  </Button>
-                </TableCell>
-              </TableRow>
-            ))}
+            {loading
+              ? Array.from({ length: 5 }).map((_, i) => (
+                  <TableRowSkeleton key={i} cols={5} />
+                ))
+              : users.map((u) => (
+                  <TableRow key={u.id}>
+                    <TableCell>
+                      <p className="font-medium">{u.name}</p>
+                      <p className="text-xs text-muted-foreground">{u.email}</p>
+                    </TableCell>
+                    <TableCell>
+                      {u.username ? (
+                        <Link
+                          href={`/u/${encodeURIComponent(u.username)}`}
+                          className="text-primary hover:underline"
+                        >
+                          @{u.username}
+                        </Link>
+                      ) : (
+                        "—"
+                      )}
+                    </TableCell>
+                    <TableCell>{u.quoteCount}</TableCell>
+                    <TableCell>
+                      <Badge
+                        variant={u.role === "admin" ? "default" : "outline"}
+                        className="gap-1 capitalize"
+                      >
+                        {u.role === "admin" ? (
+                          <Shield className="size-3" />
+                        ) : (
+                          <User className="size-3" />
+                        )}
+                        {u.role}
+                      </Badge>
+                    </TableCell>
+                    <TableCell className="text-right">
+                      <Button
+                        type="button"
+                        size="sm"
+                        variant="outline"
+                        onClick={() => toggleRole(u)}
+                      >
+                        {u.role === "admin" ? "Revoke admin" : "Make admin"}
+                      </Button>
+                    </TableCell>
+                  </TableRow>
+                ))}
           </TableBody>
         </Table>
       </div>

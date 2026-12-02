@@ -18,9 +18,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
+import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import QuoteRichEditor from "@/components/quote/QuoteRichEditor";
 import {
   copyQuoteImageToClipboard,
   downloadQuoteImage,
@@ -34,6 +35,7 @@ import {
   PALETTE_PRESETS,
   TEMPLATE_CATEGORIES,
 } from "@/lib/quote-presets";
+import { stripHtml } from "@/lib/sanitize-html";
 import { signIn, useSession } from "@lib/auth-client";
 import { uploadImageFile } from "@lib/client-upload";
 import { toast } from "sonner";
@@ -83,6 +85,7 @@ export default function QuoteEditor({
 
   const [templates, setTemplates] = useState([]);
   const [images, setImages] = useState([]);
+  const [assetsLoading, setAssetsLoading] = useState(true);
   const [templateCategory, setTemplateCategory] = useState("all");
   const [imageCategory, setImageCategory] = useState("all");
   const [imageSearch, setImageSearch] = useState("");
@@ -105,79 +108,95 @@ export default function QuoteEditor({
 
   const requestedTemplateSlug = searchParams?.get("template") || "";
   const remixId = searchParams?.get("remix") || "";
+  const queryPrompt = searchParams?.get("prompt") || "";
+  const queryAuthor = searchParams?.get("author") || "";
+  const queryTag = searchParams?.get("tag") || "";
 
   useEffect(() => {
     const load = async () => {
-      const requests = [
-        fetch("/api/templates"),
-        fetch("/api/library"),
-        mode === "create" && session?.user
-          ? fetch("/api/user/profile")
-          : Promise.resolve(null),
-        remixId ? fetch(`/api/prompt/${remixId}`) : Promise.resolve(null),
-      ];
+      setAssetsLoading(true);
+      try {
+        const requests = [
+          fetch("/api/templates"),
+          fetch("/api/library"),
+          mode === "create" && session?.user
+            ? fetch("/api/user/profile")
+            : Promise.resolve(null),
+          remixId ? fetch(`/api/prompt/${remixId}`) : Promise.resolve(null),
+        ];
 
-      const [tplRes, imgRes, profileRes, remixRes] = await Promise.all(requests);
-      const tplData = tplRes?.ok ? await tplRes.json() : [];
-      const imgData = imgRes?.ok ? await imgRes.json() : [];
-      const profileData = profileRes?.ok ? await profileRes.json() : null;
-      const remixData = remixRes?.ok ? await remixRes.json() : null;
+        const [tplRes, imgRes, profileRes, remixRes] = await Promise.all(requests);
+        const tplData = tplRes?.ok ? await tplRes.json() : [];
+        const imgData = imgRes?.ok ? await imgRes.json() : [];
+        const profileData = profileRes?.ok ? await profileRes.json() : null;
+        const remixData = remixRes?.ok ? await remixRes.json() : null;
 
-      const safeTemplates = Array.isArray(tplData) ? tplData : [];
-      setTemplates(safeTemplates);
-      setImages(Array.isArray(imgData) ? imgData : []);
+        const safeTemplates = Array.isArray(tplData) ? tplData : [];
+        setTemplates(safeTemplates);
+        setImages(Array.isArray(imgData) ? imgData : []);
 
-      setPost((current) => {
-        const next = { ...current };
+        setPost((current) => {
+          const next = { ...current };
 
-        if (remixData && mode !== "edit") {
-          next.prompt = remixData.prompt || next.prompt;
-          next.author = remixData.author || "";
-          next.tag = remixData.tag || next.tag;
-          next.image = remixData.image || next.image;
-          next.templateId = remixData.templateId || next.templateId;
-          next.aspectRatio = remixData.aspectRatio || "1:1";
-          next.styleConfig = normalizeStyleConfig(remixData.styleConfig);
-        }
+          if (remixData && mode !== "edit") {
+            next.prompt = remixData.prompt || next.prompt;
+            next.author = remixData.author || "";
+            next.tag = remixData.tag || next.tag;
+            next.image = remixData.image || next.image;
+            next.templateId = remixData.templateId || next.templateId;
+            next.aspectRatio = remixData.aspectRatio || "1:1";
+            next.styleConfig = normalizeStyleConfig(remixData.styleConfig);
+          } else if (mode !== "edit" && (queryPrompt || queryAuthor || queryTag)) {
+            if (queryPrompt) next.prompt = queryPrompt;
+            if (queryAuthor) next.author = queryAuthor;
+            if (queryTag) next.tag = queryTag;
+          }
 
-        if (profileData?.brandKit && mode === "create" && !remixData) {
-          const bk = profileData.brandKit;
-          next.styleConfig = normalizeStyleConfig({
-            ...next.styleConfig,
-            fontFamily: bk.defaultFont || next.styleConfig.fontFamily,
-            palette: bk.defaultPalette || next.styleConfig.palette,
-            watermarkText: bk.handle || next.styleConfig.watermarkText,
-            showWatermark:
-              bk.showWatermark !== undefined
-                ? bk.showWatermark
-                : next.styleConfig.showWatermark,
-          });
-        }
+          if (profileData?.brandKit && mode === "create" && !remixData) {
+            const bk = profileData.brandKit;
+            next.styleConfig = normalizeStyleConfig({
+              ...next.styleConfig,
+              fontFamily: bk.defaultFont || next.styleConfig.fontFamily,
+              palette: bk.defaultPalette || next.styleConfig.palette,
+              watermarkText: bk.handle || next.styleConfig.watermarkText,
+              showWatermark:
+                bk.showWatermark !== undefined
+                  ? bk.showWatermark
+                  : next.styleConfig.showWatermark,
+            });
+          }
 
-        if (requestedTemplateSlug) {
-          const matched = safeTemplates.find(
-            (t) =>
-              t.slug === requestedTemplateSlug ||
-              t.layoutKey === requestedTemplateSlug ||
-              t.id === requestedTemplateSlug
-          );
-          if (matched) {
-            next.templateId = matched.id;
-            if (!next.image && matched.defaultImage?.url) {
-              next.image = matched.defaultImage.url;
+          if (requestedTemplateSlug) {
+            const matched = safeTemplates.find(
+              (t) =>
+                t.slug === requestedTemplateSlug ||
+                t.layoutKey === requestedTemplateSlug ||
+                t.id === requestedTemplateSlug
+            );
+            if (matched) {
+              next.templateId = matched.id;
+              if (!next.image && matched.defaultImage?.url) {
+                next.image = matched.defaultImage.url;
+              }
             }
           }
-        }
 
-        if (!next.templateId && safeTemplates[0]) {
-          next.templateId = safeTemplates[0].id;
-          if (!next.image && safeTemplates[0].defaultImage?.url) {
-            next.image = safeTemplates[0].defaultImage.url;
+          if (!next.templateId && safeTemplates.length) {
+            const preferred =
+              safeTemplates.find(
+                (t) => t.layoutKey === "brutalist" || t.slug === "brutalist"
+              ) || safeTemplates[0];
+            next.templateId = preferred.id;
+            if (!next.image && preferred.defaultImage?.url) {
+              next.image = preferred.defaultImage.url;
+            }
           }
-        }
 
-        return next;
-      });
+          return next;
+        });
+      } finally {
+        setAssetsLoading(false);
+      }
     };
 
     load();
@@ -189,7 +208,7 @@ export default function QuoteEditor({
     [templates, post.templateId]
   );
 
-  const layoutKey = selectedTemplate?.layoutKey || "classic";
+  const layoutKey = selectedTemplate?.layoutKey || "brutalist";
   const ratioMeta = ASPECT_RATIOS[post.aspectRatio] || ASPECT_RATIOS["1:1"];
 
   const filteredTemplates = useMemo(() => {
@@ -250,7 +269,7 @@ export default function QuoteEditor({
         }
       }
 
-      if (!post.prompt.trim() || !post.tag.trim()) {
+      if (!stripHtml(post.prompt).trim() || !post.tag.trim()) {
         toast.error("Please add a quote and a tag first");
         return;
       }
@@ -401,20 +420,15 @@ export default function QuoteEditor({
               <CardContent className="flex flex-col gap-4">
                 <div className="flex flex-col gap-2">
                   <div className="flex items-center justify-between">
-                    <Label htmlFor="prompt">Quote text</Label>
+                    <Label>Quote text</Label>
                     <span className="text-xs text-muted-foreground">
-                      {post.prompt.length} chars
+                      {stripHtml(post.prompt).length} chars
                     </span>
                   </div>
-                  <Textarea
-                    id="prompt"
-                    required
+                  <QuoteRichEditor
                     value={post.prompt}
-                    onChange={(e) =>
-                      setPost({ ...post, prompt: e.target.value })
-                    }
+                    onChange={(html) => setPost({ ...post, prompt: html })}
                     placeholder="Write something memorable…"
-                    className="min-h-32 text-base"
                   />
                 </div>
 
@@ -502,35 +516,46 @@ export default function QuoteEditor({
                 </div>
               </CardHeader>
               <CardContent className="grid gap-3 sm:grid-cols-2">
-                {filteredTemplates.map((template) => {
-                  const active = post.templateId === template.id;
-                  return (
-                    <button
-                      key={template.id}
-                      type="button"
-                      onClick={() => handleTemplateSelect(template)}
-                      className={cn(
-                        "flex cursor-pointer flex-col gap-2 rounded-xl border p-3 text-left transition hover:border-primary",
-                        active
-                          ? "border-primary bg-primary/5 ring-2 ring-primary/20"
-                          : "border-border"
-                      )}
-                    >
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="font-semibold">{template.name}</span>
-                        <Badge
-                          variant={active ? "default" : "secondary"}
-                          className="capitalize"
-                        >
-                          {active ? "Active" : template.category}
-                        </Badge>
+                {assetsLoading
+                  ? Array.from({ length: 6 }).map((_, i) => (
+                      <div
+                        key={i}
+                        className="flex flex-col gap-2 rounded-xl border p-3"
+                      >
+                        <Skeleton className="h-4 w-1/2" />
+                        <Skeleton className="h-3 w-3/4" />
+                        <Skeleton className="h-3 w-2/3" />
                       </div>
-                      <p className="text-xs text-muted-foreground">
-                        {template.description}
-                      </p>
-                    </button>
-                  );
-                })}
+                    ))
+                  : filteredTemplates.map((template) => {
+                      const active = post.templateId === template.id;
+                      return (
+                        <button
+                          key={template.id}
+                          type="button"
+                          onClick={() => handleTemplateSelect(template)}
+                          className={cn(
+                            "flex cursor-pointer flex-col gap-2 rounded-xl border p-3 text-left transition hover:border-primary",
+                            active
+                              ? "border-primary bg-primary/5 ring-2 ring-primary/20"
+                              : "border-border"
+                          )}
+                        >
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-semibold">{template.name}</span>
+                            <Badge
+                              variant={active ? "default" : "secondary"}
+                              className="capitalize"
+                            >
+                              {active ? "Active" : template.category}
+                            </Badge>
+                          </div>
+                          <p className="text-xs text-muted-foreground">
+                            {template.description}
+                          </p>
+                        </button>
+                      );
+                    })}
               </CardContent>
             </Card>
           </TabsContent>
@@ -644,7 +669,7 @@ export default function QuoteEditor({
                 </div>
 
                 {/* Sliders + alignment */}
-                <div className="grid gap-4 sm:grid-cols-2">
+                <div className="grid gap-4 sm:grid-cols-3">
                   <div className="flex flex-col gap-2">
                     <div className="flex items-center justify-between text-xs">
                       <Label htmlFor="size-slider">Font size</Label>
@@ -661,6 +686,27 @@ export default function QuoteEditor({
                       value={post.styleConfig.fontSizeScale}
                       onChange={(e) =>
                         updateStyle({ fontSizeScale: Number(e.target.value) })
+                      }
+                      className="accent-primary"
+                    />
+                  </div>
+
+                  <div className="flex flex-col gap-2">
+                    <div className="flex items-center justify-between text-xs">
+                      <Label htmlFor="image-size-slider">Image size</Label>
+                      <span className="text-muted-foreground">
+                        {Math.round((post.styleConfig.imageScale || 1.25) * 100)}%
+                      </span>
+                    </div>
+                    <input
+                      id="image-size-slider"
+                      type="range"
+                      min="0.8"
+                      max="1.6"
+                      step="0.05"
+                      value={post.styleConfig.imageScale || 1.25}
+                      onChange={(e) =>
+                        updateStyle({ imageScale: Number(e.target.value) })
                       }
                       className="accent-primary"
                     />

@@ -6,12 +6,13 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu, Sparkles, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { signIn, signOut, useSession } from "@lib/auth-client";
+import { signOut, useSession } from "@lib/auth-client";
 import { isAdminClient } from "@/lib/admin-client";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
   { href: "/templates", label: "Templates" },
+  { href: "/library", label: "Library" },
   { href: "/explore", label: "Explore" },
   { href: "/playground", label: "Playground" },
 ];
@@ -22,13 +23,6 @@ const SiteHeader = () => {
   const [open, setOpen] = useState(false);
   const image = session?.user?.image;
   const admin = isAdminClient(session?.user);
-
-  const handleSignIn = () => {
-    signIn.social({
-      provider: "google",
-      callbackURL: "/dashboard",
-    });
-  };
 
   const handleSignOut = () => {
     setOpen(false);
@@ -107,7 +101,12 @@ const SiteHeader = () => {
               <Button asChild variant="ghost">
                 <Link href="/playground">Try free</Link>
               </Button>
-              <Button onClick={handleSignIn}>Sign in with Google</Button>
+              <Button asChild variant="outline">
+                <Link href="/sign-up">Sign up</Link>
+              </Button>
+              <Button asChild>
+                <Link href="/sign-in">Sign in</Link>
+              </Button>
             </>
           )}
         </div>
@@ -157,7 +156,18 @@ const SiteHeader = () => {
                 </Button>
               </>
             ) : (
-              <Button onClick={handleSignIn}>Sign in with Google</Button>
+              <>
+                <Button asChild variant="outline">
+                  <Link href="/sign-up" onClick={() => setOpen(false)}>
+                    Sign up
+                  </Link>
+                </Button>
+                <Button asChild>
+                  <Link href="/sign-in" onClick={() => setOpen(false)}>
+                    Sign in
+                  </Link>
+                </Button>
+              </>
             )}
           </div>
         </div>

@@ -17,6 +17,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { getPlatformStats, listQuotes } from "@lib/quotes";
+import { stripHtml } from "@/lib/sanitize-html";
 
 export const dynamic = "force-dynamic";
 
@@ -194,7 +195,7 @@ export default async function Home() {
                 author={featured.author}
                 tag={featured.tag}
                 image={featured.image || ""}
-                layoutKey={featured.template?.layoutKey || "classic"}
+                layoutKey={featured.template?.layoutKey || "brutalist"}
                 aspectRatio={featured.aspectRatio || "1:1"}
                 styleConfig={featured.styleConfig}
                 creator={featured.creator}
@@ -203,7 +204,7 @@ export default async function Home() {
               <div className="flex flex-col items-start gap-4">
                 <Badge variant="secondary">Quote of the Day</Badge>
                 <blockquote className="text-2xl font-bold leading-snug tracking-tight sm:text-3xl">
-                  “{featured.prompt}”
+                  “{stripHtml(featured.prompt)}”
                 </blockquote>
                 <p className="text-sm text-muted-foreground">
                   Created by{" "}

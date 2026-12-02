@@ -1,41 +1,70 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import PromptCard from "./PromptCard";
+import ListPagination from "@/components/ListPagination";
+import { QuoteCardSkeletonGrid } from "@/components/quote/QuoteCardSkeleton";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 
+const PAGE_SIZE = 12;
+
 const Feeds = ({ limit = null }) => {
   const [searchText, setSearchText] = useState("");
+  const [debouncedSearch, setDebouncedSearch] = useState("");
   const [posts, setPosts] = useState([]);
+  const [page, setPage] = useState(1);
+  const [total, setTotal] = useState(0);
+  const [totalPages, setTotalPages] = useState(1);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    const timer = setTimeout(() => setDebouncedSearch(searchText), 250);
+    return () => clearTimeout(timer);
+  }, [searchText]);
+
+  useEffect(() => {
+    setPage(1);
+  }, [debouncedSearch]);
+
+  useEffect(() => {
+    const controller = new AbortController();
     const fetchPosts = async () => {
-      const response = await fetch("/api/prompt");
-      if (!response.ok) return;
-      const data = await response.json();
-      setPosts(Array.isArray(data) ? data : []);
+      setLoading(true);
+      const pageSize = limit || PAGE_SIZE;
+      const params = new URLSearchParams({
+        page: String(limit ? 1 : page),
+        pageSize: String(pageSize),
+      });
+      if (debouncedSearch.trim()) params.set("q", debouncedSearch.trim());
+
+      try {
+        const response = await fetch(`/api/prompt?${params.toString()}`, {
+          signal: controller.signal,
+        });
+        if (!response.ok) return;
+        const data = await response.json();
+        if (Array.isArray(data)) {
+          setPosts(data);
+          setTotal(data.length);
+          setTotalPages(1);
+        } else {
+          setPosts(Array.isArray(data.items) ? data.items : []);
+          setTotal(Number(data.total) || 0);
+          setTotalPages(Number(data.totalPages) || 1);
+        }
+      } catch (error) {
+        if (error.name !== "AbortError") console.error(error);
+      } finally {
+        setLoading(false);
+      }
     };
 
     fetchPosts();
-  }, []);
-
-  const filtered = useMemo(() => {
-    const q = searchText.trim().toLowerCase();
-    const list = !q
-      ? posts
-      : posts.filter((post) => {
-          return (
-            post.prompt?.toLowerCase().includes(q) ||
-            post.author?.toLowerCase().includes(q) ||
-            post.tag?.toLowerCase().includes(q) ||
-            post.creator?.username?.toLowerCase().includes(q)
-          );
-        });
-    return limit ? list.slice(0, limit) : list;
-  }, [posts, searchText, limit]);
+    return () => controller.abort();
+  }, [debouncedSearch, page, limit]);
 
   return (
     <section id="feed" className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-10">
@@ -69,20 +98,35 @@ const Feeds = ({ limit = null }) => {
         />
       </form>
 
-      <div className="mt-8 grid w-full gap-6 sm:grid-cols-2 xl:grid-cols-3">
-        {filtered.map((post) => (
-          <PromptCard
-            key={post._id}
-            post={post}
-            handleTagClick={(tag) => setSearchText(tag)}
-          />
-        ))}
+      <div className="mt-8">
+        {loading ? (
+          <QuoteCardSkeletonGrid count={limit || 6} />
+        ) : (
+          <div className="grid w-full gap-6 sm:grid-cols-2 xl:grid-cols-3">
+            {posts.map((post) => (
+              <PromptCard
+                key={post._id}
+                post={post}
+                handleTagClick={(tag) => setSearchText(tag)}
+              />
+            ))}
+          </div>
+        )}
       </div>
 
-      {filtered.length === 0 ? (
+      {!loading && posts.length === 0 ? (
         <p className="mt-8 text-sm text-muted-foreground">
           No matching quotes found.
         </p>
+      ) : null}
+
+      {!limit && !loading ? (
+        <ListPagination
+          page={page}
+          totalPages={totalPages}
+          total={total}
+          onPageChange={setPage}
+        />
       ) : null}
     </section>
   );

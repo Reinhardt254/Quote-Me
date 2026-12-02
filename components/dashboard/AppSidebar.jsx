@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  BookMarked,
   Bookmark,
   FolderKanban,
   Home,
@@ -45,6 +46,7 @@ const userLinks = [
 const adminLinks = [
   { href: "/admin", label: "Admin overview", icon: Shield },
   { href: "/admin/quotes", label: "All quotes", icon: Quote },
+  { href: "/admin/bible", label: "Bible verses", icon: BookMarked },
   { href: "/admin/templates", label: "Templates", icon: Shapes },
   { href: "/admin/images", label: "Image library", icon: Images },
   { href: "/admin/users", label: "Users", icon: Users },

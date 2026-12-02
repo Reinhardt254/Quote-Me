@@ -28,6 +28,7 @@ export const POST = async (req) => {
       title: body.title || "Library image",
       url: body.url,
       alt: body.alt || body.title || "Library image",
+      category: body.category || "general",
     });
     return Response.json(created, { status: 201 });
   } catch (error) {

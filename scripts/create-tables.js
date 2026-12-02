@@ -36,12 +36,11 @@ async function main() {
       "image" text,
       "username" text,
       "role" text DEFAULT 'user' NOT NULL,
+      "bio" text,
+      "brand_kit" jsonb,
       "created_at" timestamp DEFAULT now() NOT NULL,
       "updated_at" timestamp DEFAULT now() NOT NULL
     );
-
-    ALTER TABLE "user"
-    ADD COLUMN IF NOT EXISTS "role" text DEFAULT 'user' NOT NULL;
 
     CREATE TABLE IF NOT EXISTS "session" (
       "id" text PRIMARY KEY NOT NULL,
@@ -84,6 +83,7 @@ async function main() {
       "title" text NOT NULL,
       "url" text NOT NULL,
       "alt" text NOT NULL,
+      "category" text DEFAULT 'general' NOT NULL,
       "created_at" timestamp DEFAULT now() NOT NULL
     );
 
@@ -92,6 +92,7 @@ async function main() {
       "name" text NOT NULL,
       "slug" text NOT NULL UNIQUE,
       "layout_key" text NOT NULL,
+      "category" text DEFAULT 'minimal' NOT NULL,
       "description" text NOT NULL,
       "active" boolean DEFAULT true NOT NULL,
       "sort_order" integer DEFAULT 0 NOT NULL,
@@ -104,18 +105,48 @@ async function main() {
       "id" text PRIMARY KEY NOT NULL,
       "user_id" text NOT NULL REFERENCES "user"("id") ON DELETE CASCADE,
       "prompt" text NOT NULL,
+      "author" text,
       "tag" text NOT NULL,
       "image" text,
       "template_id" text REFERENCES "template"("id") ON DELETE SET NULL,
+      "aspect_ratio" text DEFAULT '1:1' NOT NULL,
+      "style_config" jsonb,
+      "status" text DEFAULT 'published' NOT NULL,
+      "featured" boolean DEFAULT false NOT NULL,
+      "downloads" integer DEFAULT 0 NOT NULL,
       "created_at" timestamp DEFAULT now() NOT NULL,
       "updated_at" timestamp DEFAULT now() NOT NULL
     );
 
-    ALTER TABLE "quote"
-    ADD COLUMN IF NOT EXISTS "image" text;
+    CREATE TABLE IF NOT EXISTS "collection" (
+      "id" text PRIMARY KEY NOT NULL,
+      "user_id" text NOT NULL REFERENCES "user"("id") ON DELETE CASCADE,
+      "name" text NOT NULL,
+      "description" text,
+      "created_at" timestamp DEFAULT now() NOT NULL,
+      "updated_at" timestamp DEFAULT now() NOT NULL
+    );
 
-    ALTER TABLE "quote"
-    ADD COLUMN IF NOT EXISTS "template_id" text REFERENCES "template"("id") ON DELETE SET NULL;
+    CREATE TABLE IF NOT EXISTS "collection_quote" (
+      "id" text PRIMARY KEY NOT NULL,
+      "collection_id" text NOT NULL REFERENCES "collection"("id") ON DELETE CASCADE,
+      "quote_id" text NOT NULL REFERENCES "quote"("id") ON DELETE CASCADE,
+      "created_at" timestamp DEFAULT now() NOT NULL
+    );
+
+    CREATE TABLE IF NOT EXISTS "quote_like" (
+      "id" text PRIMARY KEY NOT NULL,
+      "user_id" text NOT NULL REFERENCES "user"("id") ON DELETE CASCADE,
+      "quote_id" text NOT NULL REFERENCES "quote"("id") ON DELETE CASCADE,
+      "created_at" timestamp DEFAULT now() NOT NULL
+    );
+
+    CREATE TABLE IF NOT EXISTS "quote_bookmark" (
+      "id" text PRIMARY KEY NOT NULL,
+      "user_id" text NOT NULL REFERENCES "user"("id") ON DELETE CASCADE,
+      "quote_id" text NOT NULL REFERENCES "quote"("id") ON DELETE CASCADE,
+      "created_at" timestamp DEFAULT now() NOT NULL
+    );
 
     CREATE INDEX IF NOT EXISTS "session_userId_idx" ON "session" ("user_id");
     CREATE INDEX IF NOT EXISTS "account_userId_idx" ON "account" ("user_id");
@@ -123,6 +154,12 @@ async function main() {
     CREATE INDEX IF NOT EXISTS "quote_userId_idx" ON "quote" ("user_id");
     CREATE INDEX IF NOT EXISTS "quote_templateId_idx" ON "quote" ("template_id");
     CREATE INDEX IF NOT EXISTS "template_slug_idx" ON "template" ("slug");
+    CREATE INDEX IF NOT EXISTS "collection_userId_idx" ON "collection" ("user_id");
+    CREATE UNIQUE INDEX IF NOT EXISTS "collection_quote_unique_idx" ON "collection_quote" ("collection_id", "quote_id");
+    CREATE UNIQUE INDEX IF NOT EXISTS "quote_like_unique_idx" ON "quote_like" ("user_id", "quote_id");
+    CREATE INDEX IF NOT EXISTS "quote_like_quoteId_idx" ON "quote_like" ("quote_id");
+    CREATE UNIQUE INDEX IF NOT EXISTS "quote_bookmark_unique_idx" ON "quote_bookmark" ("user_id", "quote_id");
+    CREATE INDEX IF NOT EXISTS "quote_bookmark_userId_idx" ON "quote_bookmark" ("user_id");
   `);
 
   const tables = await client.query(`

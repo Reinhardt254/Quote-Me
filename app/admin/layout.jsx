@@ -7,10 +7,11 @@ import { useSession } from "@lib/auth-client";
 import { isAdminClient } from "@/lib/admin-client";
 
 const titles = {
-  "/admin": "Admin",
+  "/admin": "Admin overview",
   "/admin/quotes": "Manage quotes",
   "/admin/templates": "Manage templates",
-  "/admin/images": "Manage images",
+  "/admin/images": "Image library",
+  "/admin/users": "Manage users",
 };
 
 export default function AdminLayout({ children }) {
@@ -42,7 +43,9 @@ export default function AdminLayout({ children }) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center gap-2 p-6 text-center">
         <h1 className="text-2xl font-bold">404</h1>
-        <p className="text-muted-foreground">This admin page could not be found.</p>
+        <p className="text-muted-foreground">
+          This admin page could not be found.
+        </p>
       </div>
     );
   }

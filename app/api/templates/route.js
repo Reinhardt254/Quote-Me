@@ -6,7 +6,8 @@ export const GET = async (req) => {
   try {
     const { searchParams } = new URL(req.url);
     const all = searchParams.get("all") === "1";
-    const templates = await listTemplates({ activeOnly: !all });
+    const category = searchParams.get("category") || null;
+    const templates = await listTemplates({ activeOnly: !all, category });
     return Response.json(templates);
   } catch (error) {
     console.error(error);

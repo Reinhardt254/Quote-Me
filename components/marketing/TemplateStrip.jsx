@@ -2,15 +2,18 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import QuoteCanvas from "@/components/quote/QuoteCanvas";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { useSession } from "@lib/auth-client";
 
 const SAMPLE =
   "The best relationships are built on small, consistent acts of kindness.";
 
-const TemplateStrip = () => {
+const TemplateStrip = ({ limit = 6 }) => {
+  const { data: session } = useSession();
   const [templates, setTemplates] = useState([]);
 
   useEffect(() => {
@@ -23,43 +26,79 @@ const TemplateStrip = () => {
     load();
   }, []);
 
+  const visible = limit ? templates.slice(0, limit) : templates;
+
   return (
-    <section id="templates" className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-10">
+    <section
+      id="templates"
+      className="mx-auto w-full max-w-7xl px-6 py-16 sm:px-10"
+    >
       <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <Badge variant="secondary" className="mb-3">
-            Templates
+            Template gallery
           </Badge>
           <h2 className="text-3xl font-bold tracking-tight">
-            Six ready-to-ship quote layouts
+            {templates.length || 14} ready-to-ship quote layouts
           </h2>
           <p className="mt-2 max-w-2xl text-muted-foreground">
-            Pick a template, drop in your words and an image, then download a
-            square poster for social.
+            From minimal LinkedIn accent bars to Polaroid frames, glass cards,
+            social notes, and bold brutalist posters.
           </p>
         </div>
-        <Button asChild>
-          <Link href="/dashboard/quotes/new">Open studio</Link>
-        </Button>
+        <div className="flex flex-wrap gap-2">
+          <Button asChild variant="outline">
+            <Link href="/templates">
+              Browse all templates
+              <ArrowRight className="size-4" />
+            </Link>
+          </Button>
+          <Button asChild>
+            <Link href={session?.user ? "/dashboard/quotes/new" : "/playground"}>
+              Open studio
+            </Link>
+          </Button>
+        </div>
       </div>
 
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-        {templates.map((template) => (
-          <Card key={template.id} className="overflow-hidden">
+        {visible.map((template) => (
+          <Card
+            key={template.id}
+            className="flex flex-col overflow-hidden transition hover:shadow-md"
+          >
             <CardHeader className="pb-3">
-              <CardTitle className="text-lg">{template.name}</CardTitle>
+              <div className="flex items-center justify-between gap-2">
+                <CardTitle className="text-lg">{template.name}</CardTitle>
+                <Badge variant="outline" className="capitalize">
+                  {template.category}
+                </Badge>
+              </div>
               <p className="text-sm text-muted-foreground">
                 {template.description}
               </p>
             </CardHeader>
-            <CardContent>
+            <CardContent className="flex flex-1 flex-col gap-4">
               <QuoteCanvas
                 prompt={SAMPLE}
+                author="Quote-Me"
                 tag="love"
                 image={template.defaultImage?.url || ""}
                 layoutKey={template.layoutKey}
-                className="mx-auto"
+                className="mx-auto max-w-none"
               />
+              <Button asChild variant="outline" size="sm" className="mt-auto">
+                <Link
+                  href={
+                    session?.user
+                      ? `/dashboard/quotes/new?template=${template.slug}`
+                      : `/playground?template=${template.slug}`
+                  }
+                >
+                  Use {template.name}
+                  <ArrowRight className="size-3.5" />
+                </Link>
+              </Button>
             </CardContent>
           </Card>
         ))}

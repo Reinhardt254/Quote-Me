@@ -15,6 +15,7 @@ export const PATCH = async (req, { params }) => {
     if (body.name !== undefined) values.name = body.name;
     if (body.slug !== undefined) values.slug = body.slug;
     if (body.layoutKey !== undefined) values.layoutKey = body.layoutKey;
+    if (body.category !== undefined) values.category = body.category;
     if (body.description !== undefined) values.description = body.description;
     if (body.active !== undefined) values.active = Boolean(body.active);
     if (body.sortOrder !== undefined) values.sortOrder = Number(body.sortOrder);

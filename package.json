@@ -9,6 +9,7 @@
     "db:create": "node scripts/create-tables.js",
     "db:add-quote-image": "node scripts/add-quote-image.js",
     "db:add-studio": "node scripts/add-studio-tables.js",
+    "db:add-v2": "node scripts/add-v2-features.js",
     "db:seed-templates": "node scripts/seed-templates.js",
     "db:migrate-mongo": "npm exec --yes --package=mongodb -- node scripts/migrate-mongo-to-postgres.js"
   },

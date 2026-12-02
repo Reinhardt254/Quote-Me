@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import QuoteEditor from "@/components/quote/QuoteEditor";
 
@@ -33,15 +33,23 @@ export default function EditQuotePage() {
   }
 
   return (
-    <QuoteEditor
-      mode="edit"
-      quoteId={id}
-      initialPost={{
-        prompt: post.prompt,
-        tag: post.tag,
-        image: post.image || "",
-        templateId: post.templateId || "",
-      }}
-    />
+    <Suspense
+      fallback={<p className="text-sm text-muted-foreground">Loading studio…</p>}
+    >
+      <QuoteEditor
+        mode="edit"
+        quoteId={id}
+        initialPost={{
+          prompt: post.prompt,
+          author: post.author || "",
+          tag: post.tag,
+          image: post.image || "",
+          templateId: post.templateId || "",
+          aspectRatio: post.aspectRatio || "1:1",
+          styleConfig: post.styleConfig || null,
+          status: post.status || "published",
+        }}
+      />
+    </Suspense>
   );
 }

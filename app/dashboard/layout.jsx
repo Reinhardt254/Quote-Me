@@ -6,9 +6,13 @@ import DashboardShell from "@/components/dashboard/DashboardShell";
 import { useSession } from "@lib/auth-client";
 
 const titles = {
-  "/dashboard": "Dashboard",
+  "/dashboard": "Overview",
   "/dashboard/quotes": "My quotes",
-  "/dashboard/quotes/new": "New quote",
+  "/dashboard/quotes/new": "Quote studio",
+  "/dashboard/collections": "Collections",
+  "/dashboard/favorites": "Favorites",
+  "/dashboard/brand": "Brand kit",
+  "/dashboard/settings": "Profile & settings",
 };
 
 export default function DashboardLayout({ children }) {

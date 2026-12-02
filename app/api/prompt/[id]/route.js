@@ -11,14 +11,23 @@ export const dynamic = "force-dynamic";
 
 export const GET = async (_request, { params }) => {
   try {
+    const currentUser = await getCurrentUser();
     const { id } = await params;
-    const prompt = await getQuoteById(id);
+    const prompt = await getQuoteById(id, currentUser?.id || null);
 
     if (!prompt) {
       return new Response("prompt not found", { status: 404 });
     }
 
-    return new Response(JSON.stringify(prompt), { status: 200 });
+    if (
+      prompt.status === "draft" &&
+      prompt.creator?._id !== currentUser?.id &&
+      !isAdminUser(currentUser)
+    ) {
+      return new Response("prompt not found", { status: 404 });
+    }
+
+    return Response.json(prompt);
   } catch (error) {
     console.error(error);
     return new Response("Failed to fetch prompt", { status: 500 });
@@ -32,7 +41,7 @@ export const PATCH = async (req, { params }) => {
     return new Response("Unauthorized", { status: 401 });
   }
 
-  const { prompt, tag, image, templateId } = await req.json();
+  const body = await req.json();
 
   try {
     const { id } = await params;
@@ -42,30 +51,48 @@ export const PATCH = async (req, { params }) => {
       return new Response("prompt not found", { status: 404 });
     }
 
-    if (ownerId !== currentUser.id && !isAdminUser(currentUser)) {
+    const admin = isAdminUser(currentUser);
+    if (ownerId !== currentUser.id && !admin) {
       return new Response("Forbidden", { status: 403 });
     }
 
     const payload = {
       id,
-      prompt,
-      tag,
+      viewerUserId: currentUser.id,
     };
 
-    if (image !== undefined) {
-      payload.image = typeof image === "string" ? image : null;
+    if (body.prompt !== undefined) payload.prompt = body.prompt;
+    if (body.author !== undefined) {
+      payload.author = typeof body.author === "string" ? body.author.trim() : null;
+    }
+    if (body.tag !== undefined) payload.tag = body.tag;
+    if (body.image !== undefined) {
+      payload.image = typeof body.image === "string" ? body.image : null;
+    }
+    if (body.templateId !== undefined) {
+      payload.templateId =
+        typeof body.templateId === "string" ? body.templateId : null;
+    }
+    if (body.aspectRatio !== undefined) {
+      payload.aspectRatio =
+        typeof body.aspectRatio === "string" ? body.aspectRatio : "1:1";
+    }
+    if (body.styleConfig !== undefined) {
+      payload.styleConfig =
+        body.styleConfig && typeof body.styleConfig === "object"
+          ? body.styleConfig
+          : null;
+    }
+    if (body.status !== undefined) {
+      payload.status = body.status === "draft" ? "draft" : "published";
+    }
+    if (admin && body.featured !== undefined) {
+      payload.featured = Boolean(body.featured);
     }
 
-    if (templateId !== undefined) {
-      payload.templateId = typeof templateId === "string" ? templateId : null;
-    }
+    const updated = await updateQuote(payload);
 
-    await updateQuote(payload);
-    const updated = await getQuoteById(id);
-
-    return new Response(JSON.stringify(updated), {
-      status: 200,
-    });
+    return Response.json(updated);
   } catch (error) {
     console.error(error);
     return new Response("Failed to update prompt", { status: 500 });

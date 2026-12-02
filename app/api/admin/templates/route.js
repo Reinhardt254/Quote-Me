@@ -23,11 +23,18 @@ export const POST = async (req) => {
 
   try {
     const body = await req.json();
+    const slug =
+      (body.slug || body.name || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "") || randomUUID().slice(0, 8);
+
     const created = await createTemplate({
       id: randomUUID(),
       name: body.name,
-      slug: body.slug,
-      layoutKey: body.layoutKey,
+      slug,
+      layoutKey: body.layoutKey || "classic",
+      category: body.category || "minimal",
       description: body.description || "",
       active: body.active !== false,
       sortOrder: Number(body.sortOrder) || 0,
